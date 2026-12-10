@@ -84,6 +84,7 @@ Delve deep into your link profile and discover opportunities for growth and risk
 - [Monitor Backlinks](https://monitorbacklinks.com/) - Check the good and bad backlinks for you and the competition.
 - [Respona](https://respona.com/) - The all in one link building tool.
 - [BacklinkGPT](https://www.backlinkgpt.com/) - An AI-powered link-building platform that helps you find backlink prospects and generate personalized outreach messages for faster link building.
+- [linkOreach](https://www.linkoreach.ai/) - AI link building platform. Linkzy, its agent, finds prospects with verified emails, writes personalised pitches, sends follow-ups and flags replies.
 - Other "All in one SEO tools" offer this feature as well.
 
 ## Content Optimization
