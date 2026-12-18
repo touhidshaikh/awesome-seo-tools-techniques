@@ -211,6 +211,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [JSON-LD Schema Markup Generator](https://www.jamesdflynn.com/json-ld-schema-generator/) - A utility to build schema markup using JSON-LD.
 - [Open Graph Debugger](https://developers.facebook.com/tools/debug/) - Debug Open Graph metadata.
 - [Schema.org Full List Documentation](http://schema.org/docs/full.html) - Full list of schema.org recipes for implementing structured data.
+- [SpokesX Video Chapters & OG Social Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) - Free browser-based Open Graph og:video, X player card, mobile title truncation, and YouTube 00:00 chapter timestamp validator and HTML meta generator.
 
 
 ## Articles and eBooks
