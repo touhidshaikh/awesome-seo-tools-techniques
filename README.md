@@ -125,6 +125,7 @@ Ensure your website's foundation is solid for search engines and user experience
 - [Wizardstool](https://wizardstool.com/) - A tool to check broken links.
 - [SEOnaut](https://seonaut.org) - Open source technical SEO auditing tool.
 - [Siteliner](https://www.siteliner.com/) -  Siteliner is a free tool that helps identify duplicate content, broken links, and other issues that affect your site's quality and search engine rankings.
+- [SEOCheck-AI](https://seocheck-ai.com/free-seo-check) - Free online audit scanner inspecting robots.txt AI bot directives, Core Web Vitals, and structured data schemas.
 
 
 ## Local SEO
