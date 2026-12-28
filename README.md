@@ -165,6 +165,7 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 - [Robots.txt Checker](https://support.google.com/webmasters/answer/6062598?hl=en) - Checks robots.txt files for errors.
 - [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Tests whether your website is eligible for rich results in Google Search.
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
+- [Staila AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-touhidshaikh&utm_medium=github&utm_campaign=staila) - Shows whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot, PerplexityBot and five other AI agents off a site. Free, no sign-up.
 
 
 ## Analysis and Site Auditing
