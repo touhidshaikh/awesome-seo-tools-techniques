@@ -126,6 +126,7 @@ Ensure your website's foundation is solid for search engines and user experience
 - [SEOnaut](https://seonaut.org) - Open source technical SEO auditing tool.
 - [Siteliner](https://www.siteliner.com/) -  Siteliner is a free tool that helps identify duplicate content, broken links, and other issues that affect your site's quality and search engine rankings.
 - [SEOCheck-AI](https://seocheck-ai.com/free-seo-check) - Free online audit scanner inspecting robots.txt AI bot directives, Core Web Vitals, and structured data schemas.
+- [QuickSummit Shopify Redirect Map Builder](https://quicksummit.net/shopify-redirect-map-builder/) - Matches old product paths to Shopify handles by SKU and exports a draft redirect CSV plus a separate review list.
 
 
 ## Local SEO
