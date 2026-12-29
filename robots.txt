@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://seo-tools.writeup-db.com/sitemap.xml

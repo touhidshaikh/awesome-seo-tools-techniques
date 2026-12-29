@@ -1,25 +1,1151 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEO Awesome Tools and Techniques: 125 SEO tools</title>
+<meta name="claude:search" content="Searchable directory of 125 SEO tools in 18 categories. People search and filter tools, save a stack, preview a search snippet, check page HTML, build robots.txt and structured data, and track an SEO checklist. Link-blue field with a wall of small cells that light up yellow as you type. An awesome list turned into an interactive site.">
+<meta name="description" content="Search 125 SEO tools in 18 categories, from keyword research to site audits. Save your own stack, preview search snippets, check a page and build robots.txt.">
+<link rel="canonical" href="http://seo-tools.writeup-db.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="125 SEO tools, one search box">
+<meta property="og:description" content="Search 125 SEO tools in 18 categories, from keyword research to site audits. Save your own stack, preview search snippets, check a page and build robots.txt.">
+<meta property="og:url" content="http://seo-tools.writeup-db.com/">
+<meta property="og:image" content="http://seo-tools.writeup-db.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a0dab">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231a0dab' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M6 7h9v5H6zM17 7h9v5h-9zM6 20h9v5H6zM17 20h9v5h-9zM17 13.5h9v5h-9z'/%3E%3Cpath fill='%23ffe83d' d='M6 13.5h9v5H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+<style>
+/* Colours come from the classic results page: link blue, visited purple, URL green, highlighter yellow */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#100f1a);--ink:light-dark(#17161f,#eceaf6);--soft:light-dark(#55535f,#aeabc0);
+--line:light-dark(#d9d8e3,#322f49);--panel:light-dark(#eeedfb,#1b1930);
+--field:light-dark(#1a0dab,#1c1190);--link:light-dark(#1a0dab,#aab2ff);--seen:light-dark(#681da8,#d3a6f7);
+--url:light-dark(#00601f,#7fd498);--mark:#ffe83d;--bad:light-dark(#b3141d,#ff9a94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;font-stretch:112%;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}p{margin:0;max-width:68ch}
+a{color:var(--link)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}.blue :focus-visible{outline-color:var(--mark)}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:20px}[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+mark{background:var(--mark);color:#17161f;border-radius:2px}
+.btn{min-height:44px;padding:8px 18px;border:0;border-radius:6px;background:var(--link);color:var(--bg);font-weight:600;text-decoration:none;display:inline-flex;align-items:center}
+.btn.line{background:none;color:var(--link);box-shadow:inset 0 0 0 1.5px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* Blue field: header, search, index wall */
+.blue{background:var(--field);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding-block:12px}
+header a,header button{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;background:none;border:0;padding:0}
+header a:hover,header button:hover{text-decoration:underline;text-underline-offset:4px}
+header .brand{font-weight:700;margin-right:auto}
+#stackN{background:var(--mark);color:#17161f;border-radius:99px;min-width:24px;padding:0 7px;margin-left:7px;font-weight:700;font-size:14px;text-align:center}
+h1{font-size:clamp(34px,5.6vw,52px)}
+.hero{padding-block:clamp(14px,3vw,34px) 8px}.hero p{margin-top:10px;font-size:18px;color:#dedcff}
+.bar{position:sticky;top:0;z-index:5;padding-block:12px}
+.search{display:flex;background:#fff;color:#17161f;border-radius:8px;align-items:center;padding-left:16px}
+.search svg{flex:none}.search input{flex:1;border:0;background:none;height:56px;padding:0 12px;font-size:19px;outline:0;color:#17161f}
+.search input::placeholder{color:#62606d;opacity:1}.search:focus-within{box-shadow:0 0 0 4px var(--mark)}
+.search input::-webkit-search-cancel-button{display:none}
+.search kbd{font:inherit;font-size:14px;color:#62606d;border:1px solid #c9c8d4;border-radius:4px;padding:0 8px;margin-right:16px}
+.search button{border:0;background:none;color:#1a0dab;font-weight:600;height:56px;padding:0 16px}
+.tools-row{margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chip{min-height:36px;padding:4px 14px;border-radius:99px;border:1.5px solid #a9a3f3;background:none;color:#fff;font-size:15px}
+.chip[aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:#17161f;font-weight:600}
+#count{margin-left:auto;font-size:15px}#pick{border-style:dashed}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:2px;padding-block:8px 28px}
+.cat{position:relative;text-align:left;border:0;background:#2a1dbd;color:#fff;padding:10px 12px 12px;display:grid;grid-template-columns:1fr auto;gap:8px;align-content:space-between;min-height:82px}
+.cat:hover{background:#3a2dd0}.cn{font-size:15px;font-weight:600;line-height:1.2}.ct{font-size:14px;grid-area:1/2;color:#dedcff}
+.cells{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:3px}
+.cells i{width:13px;height:9px;background:#fff;transition:background .15s,opacity .15s}
+.on .cells i{opacity:.2}.on .cells i.hit{background:var(--mark);opacity:1}
+.cat[aria-pressed=true]{background:#fff;color:#1a0dab}.cat[aria-pressed=true] .ct{color:#1a0dab}
+.cat[aria-pressed=true] .cells i{background:#1a0dab}.cat[aria-pressed=true] .cells i.hit{opacity:1;background:#1a0dab}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#17161f;color:#fff;font-size:14px;padding:4px 10px;border-radius:4px}
+
+/* Results */
+#results{padding-block:36px 72px}
+.group+.group{margin-top:56px}.intro,.moved{color:var(--soft);margin-top:8px}.moved{margin-top:18px;font-size:15px}
+.tools{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:28px 36px}
+.tool{position:relative;padding-right:74px;align-self:start}
+.go{text-decoration:none;display:block}.host{display:block;font-size:14px;color:var(--url);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.name{font-size:20px;line-height:1.25;font-weight:500;overflow-wrap:anywhere}.go:visited .name{color:var(--seen)}.go:hover .name{text-decoration:underline}
+.tool p{font-size:15px;line-height:1.5;margin-top:3px;color:var(--soft)}.tool p.long:not(.open){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more{border:0;background:none;color:var(--link);font-size:14px;padding:4px 0;text-decoration:underline}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;margin-top:5px;color:var(--soft)}
+.tag{background:var(--panel);color:var(--ink);padding:0 8px;border-radius:3px}
+.save{position:absolute;right:0;top:0;min-height:40px;min-width:62px;border:1.5px solid var(--line);background:none;border-radius:6px;font-size:14px;color:var(--link);font-weight:600}
+.save:hover{border-color:var(--link)}.save[aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:#17161f}
+.flash{outline:4px solid var(--mark);outline-offset:8px}
+.empty{max-width:60ch}.empty .row{margin-top:18px}
+#sharedBar{background:var(--panel);padding:16px 20px;margin-bottom:28px;justify-content:space-between}
+
+/* Workbench */
+.bench{background:var(--panel);padding-block:64px}
+.lead{margin-top:10px;font-size:18px;color:var(--soft)}
+.tabs{display:flex;overflow-x:auto;margin-top:28px;gap:4px}
+.tabs button{flex:none;min-height:48px;border:0;background:none;padding:0 18px;font-weight:600;color:var(--link);border-radius:8px 8px 0 0}
+.tabs [aria-selected=true]{background:var(--bg);color:var(--ink)}
+.pane{background:var(--bg);padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}
+.pane>div{display:grid;gap:16px;align-content:start}
+label,legend{font-weight:600;font-size:15px}
+.f{display:grid;gap:5px}.f input,.f select,.f textarea{width:100%;min-height:46px;padding:9px 12px;border:1.5px solid light-dark(#8a8799,#6b6787);border-radius:6px;background:var(--bg);font-size:16px}
+.f textarea{resize:vertical;line-height:1.45}fieldset{border:0;padding:0;margin:0}
+.hint{font-size:14px;color:var(--soft)}.over{color:var(--bad);font-weight:600}
+.meter{height:6px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:var(--url)}.meter.bad i{background:var(--bad)}
+.serp{border:1.5px solid var(--line);border-radius:8px;padding:20px;font-family:Arial,sans-serif;background:light-dark(#fff,#1f1f24)}.serp.m{max-width:390px}
+.serp div{font-size:14px;color:var(--soft);overflow-wrap:anywhere}.serp b{display:block;font-weight:400;font-size:20px;line-height:1.3;color:var(--link);margin:4px 0;overflow-wrap:anywhere}
+.serp p{font-size:14px;line-height:1.58;color:var(--ink)}
+pre{margin:0;overflow:auto;max-height:440px;background:light-dark(#17161f,#08070f);color:#f0effa;padding:16px;border-radius:8px;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.seg{display:inline-flex}.seg button{min-height:44px;padding:0 16px;border:1.5px solid var(--link);background:none;color:var(--link);font-weight:600}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0;border-left:0}.seg [aria-pressed=true]{background:var(--link);color:var(--bg)}
+.bots{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 18px;margin-top:6px}
+.bots label{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400;line-height:1.25}.bots small{display:block;color:var(--soft);font-size:13px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--link);flex:none}
+.audit{list-style:none;margin:0;padding:0}.audit li{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.audit b{font-size:14px;color:var(--url)}.audit .bad b{color:var(--bad)}.score{font-size:30px;font-weight:700;font-stretch:112%;line-height:1.15}
+
+/* Checklist and contribute */
+.check{padding-block:72px}.progress{display:flex;gap:18px;align-items:center;margin:24px 0 30px}.progress .meter{flex:1;height:14px}.progress .meter i{background:var(--link);transition:width .25s}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:36px 44px}
+.phases ul{list-style:none;padding:0;margin:12px 0 0}.phases li{border-top:1px solid var(--line);padding:10px 0}
+.phases label{display:flex;gap:12px;font-weight:500;font-size:16px;line-height:1.4;padding-block:4px}.phases input:checked+span{color:var(--soft);text-decoration:line-through}
+.phases li a{margin-left:32px;font-size:14px;display:inline-block;padding-block:4px}
+.add{padding-block:64px}.add .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}.add .lead{color:#dedcff}
+.add .f input,.add .f select{background:#fff;color:#17161f;border-color:#fff}.add form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.add form .wide{grid-column:1/-1}
+.add .btn{background:var(--mark);color:#17161f}.add .btn.line{background:none;color:#fff}.add pre{background:#0d0563}
+footer{padding-block:28px;color:var(--soft);font-size:15px}footer .row{gap:8px 24px}
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0b0640b3}.dlg{padding:24px;display:grid;gap:18px;align-content:start;min-height:100%}
+.dlg ul{list-style:none;margin:0;padding:0}.dlg li{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);padding:8px 0}.dlg li a{flex:1;font-weight:500}.dlg li button,.x{min-height:44px;border:0;background:none;color:var(--link);font-weight:600}
+.between{justify-content:space-between}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--mark);color:#17161f;padding:10px 20px;border-radius:6px;font-weight:600;z-index:10;max-width:90vw}
+
+@media(max-width:800px){.pane,.add .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){header .brand{width:100%}header .gh{display:none}header .wrap{gap:0 20px;padding-block:8px}.search kbd{display:none}
+.tools-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chip{flex:none}#count{order:-1;margin:0;flex:none}
+.wall{grid-template-columns:none;grid-template-rows:repeat(3,auto);grid-auto-flow:column;grid-auto-columns:176px;overflow-x:auto}
+.search input{font-size:17px;padding:0 10px}.bench,.check,.add{padding-block:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"SEO Awesome Tools and Techniques","url":"http://seo-tools.writeup-db.com/","description":"Search 125 SEO tools in 18 categories, from keyword research to site audits. Save your own stack, preview search snippets, check a page and build robots.txt.","mainEntity":{"@type":"ItemList","numberOfItems":125,"itemListElement":[{"@type":"ListItem","position":1,"name":"Ahrefs","url":"https://ahrefs.com/"},{"@type":"ListItem","position":2,"name":"SEMrush","url":"https://www.semrush.com/lp/keyword-research-b/"},{"@type":"ListItem","position":3,"name":"Seodity","url":"https://seodity.com/"},{"@type":"ListItem","position":4,"name":"Ubersuggest","url":"https://neilpatel.com/ubersuggest/"},{"@type":"ListItem","position":5,"name":"Mangools","url":"https://mangools.com/"},{"@type":"ListItem","position":6,"name":"SERanking","url":"https://seranking.com/"},{"@type":"ListItem","position":7,"name":"Moz Pro","url":"https://moz.com/"},{"@type":"ListItem","position":8,"name":"Serpstat","url":"https://serpstat.com/"},{"@type":"ListItem","position":9,"name":"SEO PowerSuite","url":"https://www.link-assistant.com/"},{"@type":"ListItem","position":10,"name":"WebCEO","url":"https://www.webceo.com/"},{"@type":"ListItem","position":11,"name":"SpyFu","url":"https://www.spyfu.com/"},{"@type":"ListItem","position":12,"name":"Zutrix","url":"https://zutrix.com/"},{"@type":"ListItem","position":13,"name":"BrightEdge","url":"https://www.brightedge.com/"},{"@type":"ListItem","position":14,"name":"CognitiveSEO","url":"https://cognitiveseo.com/"},{"@type":"ListItem","position":15,"name":"Keyword Insights","url":"https://www.keywordinsights.ai/"},{"@type":"ListItem","position":16,"name":"Clicks.so","url":"https://www.clicks.so/"},{"@type":"ListItem","position":17,"name":"SEO Utils","url":"https://seoutils.app/"},{"@type":"ListItem","position":18,"name":"Spexia","url":"https://getspexia.com"},{"@type":"ListItem","position":19,"name":"NotFair","url":"https://github.com/nowork-studio/NotFair"},{"@type":"ListItem","position":20,"name":"Google Keyword Planner","url":"https://ads.google.com/home/tools/keyword-planner/"},{"@type":"ListItem","position":21,"name":"Keyword Tool","url":"https://keywordtool.io/"},{"@type":"ListItem","position":22,"name":"KeySearch LSI Keyword","url":"https://www.keysearch.co/tools/lsi-keywords-generator"},{"@type":"ListItem","position":23,"name":"WordStream","url":"https://www.wordstream.com/keywords"},{"@type":"ListItem","position":24,"name":"Ahrefs' Keywords Generator","url":"https://ahrefs.com/keyword-generator"},{"@type":"ListItem","position":25,"name":"Semrush's Keyword Magic Tool","url":"https://www.semrush.com/analytics/keywordmagic/start"},{"@type":"ListItem","position":26,"name":"Long Tail Pro","url":"https://longtailpro.com/"},{"@type":"ListItem","position":27,"name":"Seoformulas","url":"https://www.seoformulas.com"},{"@type":"ListItem","position":28,"name":"Serp Miner","url":"https://serpminer.com/free-seo-tools"},{"@type":"ListItem","position":29,"name":"kwrds.ai","url":"https://www.kwrds.ai"},{"@type":"ListItem","position":30,"name":"AnswerThePublic","url":"https://answerthepublic.com/"},{"@type":"ListItem","position":31,"name":"Majestic","url":"https://majestic.com/"},{"@type":"ListItem","position":32,"name":"Monitor Backlinks","url":"https://monitorbacklinks.com/"},{"@type":"ListItem","position":33,"name":"Respona","url":"https://respona.com/"},{"@type":"ListItem","position":34,"name":"BacklinkGPT","url":"https://www.backlinkgpt.com/"},{"@type":"ListItem","position":35,"name":"Clearscope","url":"https://www.clearscope.io/"},{"@type":"ListItem","position":36,"name":"SurferSEO","url":"https://surferseo.com/"},{"@type":"ListItem","position":37,"name":"NeuronWriter","url":"https://neuronwriter.com/"},{"@type":"ListItem","position":38,"name":"ContentSwift","url":"https://github.com/hilmanski/contentswift"},{"@type":"ListItem","position":39,"name":"Market Muse","url":"https://www.marketmuse.com/"},{"@type":"ListItem","position":40,"name":"Frase io","url":"https://www.frase.io/"},{"@type":"ListItem","position":41,"name":"GrowthBar","url":"https://www.growthbarseo.com/"},{"@type":"ListItem","position":42,"name":"LSIGraph","url":"https://lsigraph.com/"},{"@type":"ListItem","position":43,"name":"Yoast SEO","url":"https://yoast.com/"},{"@type":"ListItem","position":44,"name":"SearchSocket","url":"https://searchsocket.com/"},{"@type":"ListItem","position":45,"name":"BlogBud AI","url":"https://blogbud.ai"},{"@type":"ListItem","position":46,"name":"GrackerAI","url":"https://gracker.ai/"},{"@type":"ListItem","position":47,"name":"SerpBear","url":"https://docs.serpbear.com/"},{"@type":"ListItem","position":48,"name":"SERPWatcher","url":"https://serpwatch.io/"},{"@type":"ListItem","position":49,"name":"AccuRanker","url":"https://www.accuranker.com/"},{"@type":"ListItem","position":50,"name":"Nightwatch","url":"https://nightwatch.io/"},{"@type":"ListItem","position":51,"name":"DAXRM","url":"https://www.daxrm.com/integrations/rank-tracker/"},{"@type":"ListItem","position":52,"name":"Google Search Console","url":"https://search.google.com/search-console/about"},{"@type":"ListItem","position":53,"name":"Screaming Frog SEO Spider","url":"https://www.screamingfrog.co.uk/seo-spider/#spider-features"},{"@type":"ListItem","position":54,"name":"SiteAnalyzer","url":"https://site-analyzer.pro/"},{"@type":"ListItem","position":55,"name":"Screpy","url":"https://screpy.com/"},{"@type":"ListItem","position":56,"name":"Sitebulb","url":"https://sitebulb.com/"},{"@type":"ListItem","position":57,"name":"Moz On-Page Grader","url":"https://moz.com/tools/onpage-grader"},{"@type":"ListItem","position":58,"name":"BROWSEO","url":"https://www.browseo.net"},{"@type":"ListItem","position":59,"name":"linkok.com","url":"https://linkok.com"},{"@type":"ListItem","position":60,"name":"PressProxy","url":"https://pressproxy.io/"},{"@type":"ListItem","position":61,"name":"Wizardstool","url":"https://wizardstool.com/"},{"@type":"ListItem","position":62,"name":"SEOnaut","url":"https://seonaut.org"},{"@type":"ListItem","position":63,"name":"Siteliner","url":"https://www.siteliner.com/"},{"@type":"ListItem","position":64,"name":"SEOCheck-AI","url":"https://seocheck-ai.com/free-seo-check"},{"@type":"ListItem","position":65,"name":"QuickSummit Shopify Redirect Map Builder","url":"https://quicksummit.net/shopify-redirect-map-builder/"},{"@type":"ListItem","position":66,"name":"BrightLocal","url":"https://www.brightlocal.com/local-seo-tools/"},{"@type":"ListItem","position":67,"name":"Whitespark","url":"https://whitespark.ca/"},{"@type":"ListItem","position":68,"name":"LocalFalcon","url":"https://www.localfalcon.com/"},{"@type":"ListItem","position":69,"name":"Grid My Business","url":"https://gridmybusiness.com/"},{"@type":"ListItem","position":70,"name":"Moz Local","url":"https://moz.com/products/local"},{"@type":"ListItem","position":71,"name":"SEO Gets","url":"https://seogets.com/"},{"@type":"ListItem","position":72,"name":"Vaneform","url":"https://vaneform.com/"},{"@type":"ListItem","position":73,"name":"SEO Minion","url":"https://chrome.google.com/webstore/detail/seo-minion/giihipjfimkajhlcilipnjeohabimjhi"},{"@type":"ListItem","position":74,"name":"SEOquake","url":"https://www.seoquake.com/index.html"},{"@type":"ListItem","position":75,"name":"Woorank","url":"https://www.woorank.com/en/privacy"},{"@type":"ListItem","position":76,"name":"Keyword Surfer","url":"https://surferseo.com/keyword-surfer-extension/"},{"@type":"ListItem","position":77,"name":"MozBar","url":"https://moz.com/products/pro/seo-toolbar"},{"@type":"ListItem","position":78,"name":"Ahrefs' SEO Toolbar","url":"https://chrome.google.com/webstore/detail/ahrefs-seo-toolbar-on-pag/hgmoccdbjhknikckedaaebbpdeebhiei"},{"@type":"ListItem","position":79,"name":"Redirect Path","url":"https://chrome.google.com/webstore/detail/redirect-path/aomidfkchockcldhbkggjokdkkebmdll?hl=en"},{"@type":"ListItem","position":80,"name":"META SEO inspector","url":"https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef?hl=en"},{"@type":"ListItem","position":81,"name":"Similarweb","url":"https://chrome.google.com/webstore/detail/similarweb-traffic-rank-w/hoklmmgfnpapgjgcpechhaamimifchmp?hl=en"},{"@type":"ListItem","position":82,"name":"MST SERP Counter","url":"https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn"},{"@type":"ListItem","position":83,"name":"TextOptimizer","url":"https://chrome.google.com/webstore/detail/textoptimizer/fdbbkmpdjmpnebmdgbhcodhlafiicnkd"},{"@type":"ListItem","position":84,"name":"SEO Search Simulator","url":"https://chrome.google.com/webstore/detail/seo-search-simulator-by-n/edfjfgjklednkencfhnokmkajbgfhpon?hl=en"},{"@type":"ListItem","position":85,"name":"BuzzSumo","url":"https://chrome.google.com/webstore/detail/buzzsumo/phpihcpfhciibkmlllgcjkbmhhpcaojc?hl=en"},{"@type":"ListItem","position":86,"name":"Google Lighthouse","url":"https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk"},{"@type":"ListItem","position":87,"name":"Broken Link Checker","url":"https://www.brokenlinkcheck.com/"},{"@type":"ListItem","position":88,"name":"Robots.txt Checker","url":"https://support.google.com/webmasters/answer/6062598?hl=en"},{"@type":"ListItem","position":89,"name":"Lighthouse Rich Result Checker","url":"https://search.google.com/test/rich-results"},{"@type":"ListItem","position":90,"name":"XML Sitemap Checker","url":"https://www.xml-sitemaps.com/validate-xml-sitemap.html"},{"@type":"ListItem","position":91,"name":"Staila AI Crawler Checker","url":"https://staila.app/ai-crawler-checker?utm_source=github-touhidshaikh&utm_medium=github&utm_campaign=staila"},{"@type":"ListItem","position":92,"name":"Raven Tools","url":"https://raventools.com/"},{"@type":"ListItem","position":93,"name":"Seobility","url":"https://www.seobility.net/en/"},{"@type":"ListItem","position":94,"name":"Woorank","url":"https://www.woorank.com/pt/"},{"@type":"ListItem","position":95,"name":"Buzzsumo","url":"https://app.buzzsumo.com"},{"@type":"ListItem","position":96,"name":"ContentStudio","url":"https://app.contentstudio.io"},{"@type":"ListItem","position":97,"name":"SimilarWeb","url":"http://www.similarweb.com/"},{"@type":"ListItem","position":98,"name":"SearchAttention","url":"https://searchattention.com"},{"@type":"ListItem","position":99,"name":"Applinks Documentation","url":"http://applinks.org/documentation/"},{"@type":"ListItem","position":100,"name":"Diretrizes para Webmasters","url":"https://support.google.com/webmasters/answer/35769"},{"@type":"ListItem","position":101,"name":"Open Graph Protocol","url":"http://opengraphprotocol.org/"},{"@type":"ListItem","position":102,"name":"Sitelinks Search Box","url":"https://developers.google.com/structured-data/slsb-overview"},{"@type":"ListItem","position":103,"name":"Open Link Profiler","url":"http://openlinkprofiler.org/"},{"@type":"ListItem","position":104,"name":"Google Mobile Friendly Test","url":"https://www.google.com/webmasters/tools/mobile-friendly"},{"@type":"ListItem","position":105,"name":"Google PageSpeed Insights","url":"https://developers.google.com/speed/pagespeed/insights/"},{"@type":"ListItem","position":106,"name":"GTMetrix","url":"https://gtmetrix.com/"},{"@type":"ListItem","position":107,"name":"Loader.io","url":"https://loader.io/"},{"@type":"ListItem","position":108,"name":"WebPageTest","url":"http://www.webpagetest.org/"},{"@type":"ListItem","position":109,"name":"FAQ Schema Generator","url":"https://foxmaya.com/tools/faq-schema-generator"},{"@type":"ListItem","position":110,"name":"JSON-LD Schema Markup Generator","url":"https://www.jamesdflynn.com/json-ld-schema-generator/"},{"@type":"ListItem","position":111,"name":"Open Graph Debugger","url":"https://developers.facebook.com/tools/debug/"},{"@type":"ListItem","position":112,"name":"Schema.org Full List Documentation","url":"http://schema.org/docs/full.html"},{"@type":"ListItem","position":113,"name":"SpokesX Video Chapters & OG Social Card Generator","url":"https://www.spokesx.com/tools/video-chapters-og-social-card-generator"},{"@type":"ListItem","position":114,"name":"eBook O Guia Completo de SEO em 2015 e Além","url":"http://materiais.resultadosdigitais.com.br/guia-completo-seo"},{"@type":"ListItem","position":115,"name":"Schema.org – Dando Significado ao Conteúdo na Internet","url":"http://blog.popupdesign.com.br/schema-org-dando-significado-ao-conteudo-na-internet"},{"@type":"ListItem","position":116,"name":"15 Awesome SEO Tools to Spy on Your Competitors","url":"https://mention.com/en/blog/competitor-seo-tools/"},{"@type":"ListItem","position":117,"name":"Faster Sites: Beyond PageSpeed Insights","url":"https://moz.com/blog/faster-sites-beyond-pagespeed-insights"},{"@type":"ListItem","position":118,"name":"How Online Reviews Impact Local SEO","url":"https://www.shopify.com/retail/119916611-how-online-reviews-impact-local-seo-and-why-they-matter-to-your-bottom-line"},{"@type":"ListItem","position":119,"name":"How to Rank in 2018: The SEO Checklist","url":"https://moz.com/blog/rank-in-2018-seo-checklist"},{"@type":"ListItem","position":120,"name":"How to Write Great Schema Markup for Your Company","url":"https://www.semrush.com/blog/schema-markup-for-company-corporations"},{"@type":"ListItem","position":121,"name":"Mastering SEO for Developers","url":"https://www.git-tower.com/blog/seo-for-developers/"},{"@type":"ListItem","position":122,"name":"The Definitive Guide to SEO for this year","url":"https://backlinko.com/seo-this-year"},{"@type":"ListItem","position":123,"name":"Pingdom","url":"https://tools.pingdom.com/"},{"@type":"ListItem","position":124,"name":"DebugBear","url":"https://www.debugbear.com/test/website-speed"},{"@type":"ListItem","position":125,"name":"MuseTool","url":"https://musetool.online"}]}}</script>
+</head>
+<body>
+<header class="blue"><div class="wrap">
+<a class="brand" href="http://seo-tools.writeup-db.com/">SEO Awesome Tools and Techniques</a>
+<a href="#workbench">Workbench</a><a href="#checklist">Checklist</a><a class="gh" href="https://github.com/touhidshaikh/awesome-seo-tools-techniques" target="_blank" rel="noopener">GitHub</a>
+<button type="button" id="openStack">My stack <span id="stackN">0</span></button>
+</div></header>
+
+<main>
+<div id="directory">
+<div class="blue hero"><div class="wrap"><h1>125 SEO tools, one search box</h1>
+<p>Each cell below is a tool. Type what you need and watch the matches light up.</p></div></div>
+<div class="blue bar"><div class="wrap">
+<div class="search" role="search"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#1a0dab" stroke-width="2.5" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="m14 14 6 6"/></svg>
+<input id="q" type="search" autocomplete="off" placeholder="Try broken links or schema" aria-label="Search the tools"><kbd title="Press / to search">/</kbd><button type="button" id="clear" hidden>Clear</button></div>
+<div class="tools-row">
+<button class="chip" type="button" data-tag="free" aria-pressed="false" title="The description says it is free or has a free tool">Free</button>
+<button class="chip" type="button" data-tag="open-source" aria-pressed="false">Open source</button>
+<button class="chip" type="button" data-tag="ai" aria-pressed="false">AI</button>
+<button class="chip" type="button" data-tag="extension" aria-pressed="false">Browser extension</button>
+<button class="chip" type="button" id="pick">Pick one for me</button>
+<span id="count" role="status">125 tools</span></div>
+</div></div>
+<div class="blue"><div class="wrap wall" id="wall" role="group" aria-label="Filter by category">
+<button type="button" class="cat" data-cat="all-in-one-seo-tools" aria-pressed="false"><span class="cn">All in one SEO tools</span><span class="cells" aria-hidden="true"><i data-t="16mta0x"></i><i data-t="1e7jbar"></i><i data-t="b8ua6r"></i><i data-t="x54q6b"></i><i data-t="1cfx8z4"></i><i data-t="3ot3nu"></i><i data-t="j8zlhu"></i><i data-t="16ym0p8"></i><i data-t="1dj326r"></i><i data-t="hwqcj7"></i><i data-t="tqu5b7"></i><i data-t="2mazpu"></i><i data-t="64z9jf"></i><i data-t="g7e3xt"></i><i data-t="vrt5zj"></i><i data-t="1ux1t6"></i><i data-t="h8uapw"></i><i data-t="13y1416"></i><i data-t="7g99a3"></i></span><span class="ct">19</span></button>
+<button type="button" class="cat" data-cat="keyword-research" aria-pressed="false"><span class="cn">Keyword Research</span><span class="cells" aria-hidden="true"><i data-t="mgbeem"></i><i data-t="ycq8bw"></i><i data-t="1smv196"></i><i data-t="1kludgd"></i><i data-t="81tpft"></i><i data-t="1br8yks"></i><i data-t="9d3dlp"></i><i data-t="1rs8csu"></i><i data-t="qu2pd6"></i><i data-t="gqylh6"></i><i data-t="1g08qb2"></i></span><span class="ct">11</span></button>
+<button type="button" class="cat" data-cat="backlink-analysis" aria-pressed="false"><span class="cn">Backlink Analysis</span><span class="cells" aria-hidden="true"><i data-t="cqll50"></i><i data-t="11t3zj2"></i><i data-t="190xtni"></i><i data-t="15o9ele"></i></span><span class="ct">4</span></button>
+<button type="button" class="cat" data-cat="content-optimization" aria-pressed="false"><span class="cn">Content Optimization</span><span class="cells" aria-hidden="true"><i data-t="1kl8ji"></i><i data-t="1qrvud2"></i><i data-t="edpxzc"></i><i data-t="90z42v"></i><i data-t="hb0wdc"></i><i data-t="9yqvji"></i><i data-t="5rkxqr"></i><i data-t="1ivrgeo"></i><i data-t="1lwuqii"></i><i data-t="1peli75"></i><i data-t="bmxlhy"></i><i data-t="1udb8lk"></i></span><span class="ct">12</span></button>
+<button type="button" class="cat" data-cat="rank-tracking" aria-pressed="false"><span class="cn">Rank Tracking</span><span class="cells" aria-hidden="true"><i data-t="1azzw1r"></i><i data-t="3q0apc"></i><i data-t="1dfxtpb"></i><i data-t="1gizgqg"></i><i data-t="1ad7luu"></i></span><span class="ct">5</span></button>
+<button type="button" class="cat" data-cat="technical-seo" aria-pressed="false"><span class="cn">Technical SEO</span><span class="cells" aria-hidden="true"><i data-t="g0xae2"></i><i data-t="cxc2"></i><i data-t="2i0pqu"></i><i data-t="1isif8"></i><i data-t="jsk5w8"></i><i data-t="k8z3ep"></i><i data-t="1xnc9np"></i><i data-t="164hvm6"></i><i data-t="1541ls6"></i><i data-t="13hw4ya"></i><i data-t="yj9dja"></i><i data-t="u07av1"></i><i data-t="1vft2dw"></i><i data-t="jbh4hp"></i></span><span class="ct">14</span></button>
+<button type="button" class="cat" data-cat="local-seo" aria-pressed="false"><span class="cn">Local SEO</span><span class="cells" aria-hidden="true"><i data-t="us82b9"></i><i data-t="g6q1qt"></i><i data-t="1jf5bv2"></i><i data-t="cifwcg"></i><i data-t="k82ssn"></i></span><span class="ct">5</span></button>
+<button type="button" class="cat" data-cat="seo-analytics" aria-pressed="false"><span class="cn">SEO Analytics</span><span class="cells" aria-hidden="true"><i data-t="g0xae2"></i><i data-t="kei48m"></i><i data-t="1alozds"></i></span><span class="ct">3</span></button>
+<button type="button" class="cat" data-cat="seo-browser-extensions" aria-pressed="false"><span class="cn">SEO Browser Extensions</span><span class="cells" aria-hidden="true"><i data-t="1j1dlbo"></i><i data-t="uv4d6"></i><i data-t="1736js6"></i><i data-t="sd60u4"></i><i data-t="8myiph"></i><i data-t="nhuerc"></i><i data-t="19aomja"></i><i data-t="yvl4c7"></i><i data-t="bn3yfw"></i><i data-t="134s7vm"></i><i data-t="hw8m6w"></i><i data-t="fsvyrb"></i><i data-t="1sf3pz3"></i><i data-t="ohc05b"></i></span><span class="ct">14</span></button>
+<button type="button" class="cat" data-cat="validator--checker" aria-pressed="false"><span class="cn">Validator / Checker</span><span class="cells" aria-hidden="true"><i data-t="1atbnsj"></i><i data-t="atc520"></i><i data-t="yflbwy"></i><i data-t="1kc9n3i"></i><i data-t="1prbd36"></i></span><span class="ct">5</span></button>
+<button type="button" class="cat" data-cat="analysis-and-site-auditing" aria-pressed="false"><span class="cn">Analysis and Site Auditing</span><span class="cells" aria-hidden="true"><i data-t="x54q6b"></i><i data-t="cxc2"></i><i data-t="145rsb3"></i><i data-t="15wcpl6"></i><i data-t="1ng8e8"></i></span><span class="ct">5</span></button>
+<button type="button" class="cat" data-cat="content-and-social-media" aria-pressed="false"><span class="cn">Content and Social Media</span><span class="cells" aria-hidden="true"><i data-t="1s7ld3q"></i><i data-t="a09em3"></i><i data-t="192gkez"></i><i data-t="1j08lua"></i></span><span class="ct">4</span></button>
+<button type="button" class="cat" data-cat="documentation-and-guidelines" aria-pressed="false"><span class="cn">Documentation and Guidelines</span><span class="cells" aria-hidden="true"><i data-t="1wi3aqm"></i><i data-t="qthsb4"></i><i data-t="qfiz0f"></i><i data-t="w6klvo"></i></span><span class="ct">4</span></button>
+<button type="button" class="cat" data-cat="keyword-and-competitor-research" aria-pressed="false"><span class="cn">Keyword and Competitor Research</span><span class="cells" aria-hidden="true"><i data-t="16mta0x"></i><i data-t="1e7jbar"></i><i data-t="ycq8bw"></i><i data-t="192gkez"></i><i data-t="1h99b5o"></i></span><span class="ct">5</span></button>
+<button type="button" class="cat" data-cat="performance-and-speed" aria-pressed="false"><span class="cn">Performance and Speed</span><span class="cells" aria-hidden="true"><i data-t="b9qas2"></i><i data-t="ezwpnl"></i><i data-t="uxyzwm"></i><i data-t="xcyf18"></i><i data-t="6d4hgk"></i></span><span class="ct">5</span></button>
+<button type="button" class="cat" data-cat="rich-snippets-and-structured-data" aria-pressed="false"><span class="cn">Rich Snippets and Structured Data</span><span class="cells" aria-hidden="true"><i data-t="yflbwy"></i><i data-t="1b5uz2o"></i><i data-t="u4dskd"></i><i data-t="15gn20j"></i><i data-t="1ni0osb"></i><i data-t="1bhrecq"></i></span><span class="ct">6</span></button>
+<button type="button" class="cat" data-cat="articles-and-ebooks" aria-pressed="false"><span class="cn">Articles and eBooks</span><span class="cells" aria-hidden="true"><i data-t="uc0d0"></i><i data-t="vzj952"></i><i data-t="195eoe8"></i><i data-t="1mqnjcx"></i><i data-t="mhruvn"></i><i data-t="1dchm9f"></i><i data-t="t0gt8r"></i><i data-t="l1u36v"></i><i data-t="8u3aup"></i></span><span class="ct">9</span></button>
+<button type="button" class="cat" data-cat="miscellaneous-tools" aria-pressed="false"><span class="cn">Miscellaneous Tools</span><span class="cells" aria-hidden="true"><i data-t="uxyzwm"></i><i data-t="1v0ouih"></i><i data-t="1ejuvpk"></i><i data-t="19rvahe"></i></span><span class="ct">4</span></button>
+</div></div>
+<div class="wrap" id="results">
+<div id="sharedBar" class="row" hidden><strong id="sharedText"></strong><span class="row"><button class="btn" type="button" id="saveShared">Save all to my stack</button><button class="btn line" type="button" id="leaveShared">Show every tool</button></span></div>
+<div id="hits" hidden><h2 id="hitsTitle"></h2><p class="intro" id="hitsIntro"></p><ul class="tools" id="hitList"></ul>
+<div class="empty" id="empty" hidden><p>No tool here matches all of that. Use fewer words, or remove a filter. If you know a tool that belongs here, add it.</p><div class="row"><button class="btn" type="button" id="reset">Clear search and filters</button><a class="btn line" href="#add">Add a tool</a></div></div></div>
+<div id="all">
+<section class="group" id="all-in-one-seo-tools"><h2>All in one SEO tools</h2><p class="intro">From keyword research to link analysis, these tools are the Swiss army knives of the SEO world.</p>
+<ul class="tools"><li class="tool" id="t-16mta0x" data-cats="all-in-one-seo-tools keyword-and-competitor-research" data-tags="">
+<a class="go" href="https://ahrefs.com/" target="_blank" rel="noopener"><span class="host">ahrefs.com</span><span class="name">Ahrefs</span></a>
+<p>Everything you need to rank higher &amp; get more traffic.</p>
+<div class="meta"><span class="also">Also in <a href="#keyword-and-competitor-research">Keyword and Competitor Research</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Ahrefs">Save</button></li>
+<li class="tool" id="t-1e7jbar" data-cats="all-in-one-seo-tools keyword-and-competitor-research" data-tags="">
+<a class="go" href="https://www.semrush.com/lp/keyword-research-b/" target="_blank" rel="noopener"><span class="host">semrush.com</span><span class="name">SEMrush</span></a>
+<p>Do SEO, content marketing, competitor research, PPC and social media marketing from just one platform.</p>
+<div class="meta"><span class="also">Also in <a href="#keyword-and-competitor-research">Keyword and Competitor Research</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEMrush">Save</button></li>
+<li class="tool" id="t-b8ua6r" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://seodity.com/" target="_blank" rel="noopener"><span class="host">seodity.com</span><span class="name">Seodity</span></a>
+<p>Seodity is a complete SEO toolkit to grow your business.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Seodity">Save</button></li>
+<li class="tool" id="t-x54q6b" data-cats="all-in-one-seo-tools analysis-and-site-auditing" data-tags="">
+<a class="go" href="https://neilpatel.com/ubersuggest/" target="_blank" rel="noopener"><span class="host">neilpatel.com</span><span class="name">Ubersuggest</span></a>
+<p>Want more traffic? Ubersuggest shows you how to win the game of SEO.</p>
+<div class="meta"><span class="also">Also in <a href="#analysis-and-site-auditing">Analysis and Site Auditing</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Ubersuggest">Save</button></li>
+<li class="tool" id="t-1cfx8z4" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://mangools.com/" target="_blank" rel="noopener"><span class="host">mangools.com</span><span class="name">Mangools</span></a>
+<p>Juicy SEO tools you will love.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Mangools">Save</button></li>
+<li class="tool" id="t-3ot3nu" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://seranking.com/" target="_blank" rel="noopener"><span class="host">seranking.com</span><span class="name">SERanking</span></a>
+<p>All-in-one agency-tailored SEO platform.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SERanking">Save</button></li>
+<li class="tool" id="t-j8zlhu" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://moz.com/" target="_blank" rel="noopener"><span class="host">moz.com</span><span class="name">Moz Pro</span></a>
+<p>SEO software and data to help you increase traffic, rankings, and visibility in search results.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Moz Pro">Save</button></li>
+<li class="tool" id="t-16ym0p8" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://serpstat.com/" target="_blank" rel="noopener"><span class="host">serpstat.com</span><span class="name">Serpstat</span></a>
+<p>SEO management platform.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Serpstat">Save</button></li>
+<li class="tool" id="t-1dj326r" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://www.link-assistant.com/" target="_blank" rel="noopener"><span class="host">link-assistant.com</span><span class="name">SEO PowerSuite</span></a>
+<p>Rankings, on-page, backlinks, and reports — all in one easy-to-use toolkit.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEO PowerSuite">Save</button></li>
+<li class="tool" id="t-hwqcj7" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://www.webceo.com/" target="_blank" rel="noopener"><span class="host">webceo.com</span><span class="name">WebCEO</span></a>
+<p>SEO &amp; digital marketing tools. For agency-level analysis, reports &amp; lead generation.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save WebCEO">Save</button></li>
+<li class="tool" id="t-tqu5b7" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://www.spyfu.com/" target="_blank" rel="noopener"><span class="host">spyfu.com</span><span class="name">SpyFu</span></a>
+<p>SEO marketing suite, PPC analyzer, historic data, competitive analysis, backlink outreach, unlimited keyword &amp; domain projects, custom reporting.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SpyFu">Save</button></li>
+<li class="tool" id="t-2mazpu" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://zutrix.com/" target="_blank" rel="noopener"><span class="host">zutrix.com</span><span class="name">Zutrix</span></a>
+<p>SEO Tools to boost your traffic.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Zutrix">Save</button></li>
+<li class="tool" id="t-64z9jf" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://www.brightedge.com/" target="_blank" rel="noopener"><span class="host">brightedge.com</span><span class="name">BrightEdge</span></a>
+<p>BrightEdge is an enterprise SEO platform for data-driven content optimization and competitive analysis, ideal for large businesses.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save BrightEdge">Save</button></li>
+<li class="tool" id="t-g7e3xt" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://cognitiveseo.com/" target="_blank" rel="noopener"><span class="host">cognitiveseo.com</span><span class="name">CognitiveSEO</span></a>
+<p>This tool provides comprehensive backlink analysis and content auditing to enhance your SEO strategy.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save CognitiveSEO">Save</button></li>
+<li class="tool" id="t-vrt5zj" data-cats="all-in-one-seo-tools" data-tags="ai">
+<a class="go" href="https://www.keywordinsights.ai/" target="_blank" rel="noopener"><span class="host">keywordinsights.ai</span><span class="name">Keyword Insights</span></a>
+<p>Make Better Content Faster. Much Faster. Transform Your Content and SEO Strategy with AI.</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Keyword Insights">Save</button></li>
+<li class="tool" id="t-1ux1t6" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://www.clicks.so/" target="_blank" rel="noopener"><span class="host">clicks.so</span><span class="name">Clicks.so</span></a>
+<p>The Beginner-Friendly Affordable SEO Tool.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Clicks.so">Save</button></li>
+<li class="tool" id="t-h8uapw" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://seoutils.app/" target="_blank" rel="noopener"><span class="host">seoutils.app</span><span class="name">SEO Utils</span></a>
+<p>An SEO desktop application built for macOS, Windows, Linux.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEO Utils">Save</button></li>
+<li class="tool" id="t-13y1416" data-cats="all-in-one-seo-tools" data-tags="">
+<a class="go" href="https://getspexia.com" target="_blank" rel="noopener"><span class="host">getspexia.com</span><span class="name">Spexia</span></a>
+<p>All in one tool to create &amp; optimize informational content (specialized on ECom shops).</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Spexia">Save</button></li>
+<li class="tool" id="t-7g99a3" data-cats="all-in-one-seo-tools" data-tags="open-source">
+<a class="go" href="https://github.com/nowork-studio/NotFair" target="_blank" rel="noopener"><span class="host">github.com</span><span class="name">NotFair</span></a>
+<p>Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads; covers site analysis, keyword research, meta tags, schema markup, and content writing, with live data from Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.</p>
+<div class="meta"><span class="tag">Open source</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save NotFair">Save</button></li></ul></section>
+<section class="group" id="keyword-research"><h2>Keyword Research</h2><p class="intro">Uncover high-potential keywords to target and captivate your audience.</p>
+<ul class="tools"><li class="tool" id="t-mgbeem" data-cats="keyword-research" data-tags="free">
+<a class="go" href="https://ads.google.com/home/tools/keyword-planner/" target="_blank" rel="noopener"><span class="host">ads.google.com</span><span class="name">Google Keyword Planner</span></a>
+<p>Free tool from Google Ads that provides keyword ideas and traffic estimates.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Google Keyword Planner">Save</button></li>
+<li class="tool" id="t-ycq8bw" data-cats="keyword-research keyword-and-competitor-research" data-tags="">
+<a class="go" href="https://keywordtool.io/" target="_blank" rel="noopener"><span class="host">keywordtool.io</span><span class="name">Keyword Tool</span></a>
+<p>Find great keywords using Google Autocomplete.</p>
+<div class="meta"><span class="also">Also in <a href="#keyword-and-competitor-research">Keyword and Competitor Research</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Keyword Tool">Save</button></li>
+<li class="tool" id="t-1smv196" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://www.keysearch.co/tools/lsi-keywords-generator" target="_blank" rel="noopener"><span class="host">keysearch.co</span><span class="name">KeySearch LSI Keyword</span></a>
+<p>Enter any keyword to generate semantically related LSI keywords to improve your SEO.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save KeySearch LSI Keyword">Save</button></li>
+<li class="tool" id="t-1kludgd" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://www.wordstream.com/keywords" target="_blank" rel="noopener"><span class="host">wordstream.com</span><span class="name">WordStream</span></a>
+<p>One tool to discover and prioritize the best keywords to target.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save WordStream">Save</button></li>
+<li class="tool" id="t-81tpft" data-cats="keyword-research" data-tags="free">
+<a class="go" href="https://ahrefs.com/keyword-generator" target="_blank" rel="noopener"><span class="host">ahrefs.com</span><span class="name">Ahrefs&#39; Keywords Generator</span></a>
+<p>Free keyword generator ideas by Ahref.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Ahrefs&#39; Keywords Generator">Save</button></li>
+<li class="tool" id="t-1br8yks" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://www.semrush.com/analytics/keywordmagic/start" target="_blank" rel="noopener"><span class="host">semrush.com</span><span class="name">Semrush&#39;s Keyword Magic Tool</span></a>
+<p>Find millions of keyword suggestions for your SEO.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Semrush&#39;s Keyword Magic Tool">Save</button></li>
+<li class="tool" id="t-9d3dlp" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://longtailpro.com/" target="_blank" rel="noopener"><span class="host">longtailpro.com</span><span class="name">Long Tail Pro</span></a>
+<p>The best keyword research tool for long tail keywords.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Long Tail Pro">Save</button></li>
+<li class="tool" id="t-1rs8csu" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://www.seoformulas.com" target="_blank" rel="noopener"><span class="host">seoformulas.com</span><span class="name">Seoformulas</span></a>
+<p>Discover untapped keywords and build powerful SEO formulas to rank higher in the SERPs.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Seoformulas">Save</button></li>
+<li class="tool" id="t-qu2pd6" data-cats="keyword-research" data-tags="free">
+<a class="go" href="https://serpminer.com/free-seo-tools" target="_blank" rel="noopener"><span class="host">serpminer.com</span><span class="name">Serp Miner</span></a>
+<p>Free Keyword Research Tools: Find long-tail keywords using Google Autocomplete and check the exact search volume of keywords in bulk.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Serp Miner">Save</button></li>
+<li class="tool" id="t-gqylh6" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://www.kwrds.ai" target="_blank" rel="noopener"><span class="host">kwrds.ai</span><span class="name">kwrds.ai</span></a>
+<p>Find great keywords &amp; questions people are asking.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save kwrds.ai">Save</button></li>
+<li class="tool" id="t-1g08qb2" data-cats="keyword-research" data-tags="">
+<a class="go" href="https://answerthepublic.com/" target="_blank" rel="noopener"><span class="host">answerthepublic.com</span><span class="name">AnswerThePublic</span></a>
+<p>AnswerThePublic visualizes search questions and autocomplete searches in an easy-to-digest keyword research tool that helps you create content ideas.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save AnswerThePublic">Save</button></li></ul></section>
+<section class="group" id="backlink-analysis"><h2>Backlink Analysis</h2><p class="intro">Delve deep into your link profile and discover opportunities for growth and risk mitigation.</p>
+<ul class="tools"><li class="tool" id="t-cqll50" data-cats="backlink-analysis" data-tags="">
+<a class="go" href="https://majestic.com/" target="_blank" rel="noopener"><span class="host">majestic.com</span><span class="name">Majestic</span></a>
+<p>Find out who links to your website.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Majestic">Save</button></li>
+<li class="tool" id="t-11t3zj2" data-cats="backlink-analysis" data-tags="">
+<a class="go" href="https://monitorbacklinks.com/" target="_blank" rel="noopener"><span class="host">monitorbacklinks.com</span><span class="name">Monitor Backlinks</span></a>
+<p>Check the good and bad backlinks for you and the competition.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Monitor Backlinks">Save</button></li>
+<li class="tool" id="t-190xtni" data-cats="backlink-analysis" data-tags="">
+<a class="go" href="https://respona.com/" target="_blank" rel="noopener"><span class="host">respona.com</span><span class="name">Respona</span></a>
+<p>The all in one link building tool.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Respona">Save</button></li>
+<li class="tool" id="t-15o9ele" data-cats="backlink-analysis" data-tags="ai">
+<a class="go" href="https://www.backlinkgpt.com/" target="_blank" rel="noopener"><span class="host">backlinkgpt.com</span><span class="name">BacklinkGPT</span></a>
+<p>An AI-powered link-building platform that helps you find backlink prospects and generate personalized outreach messages for faster link building.</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save BacklinkGPT">Save</button></li></ul></section>
+<section class="group" id="content-optimization"><h2>Content Optimization</h2><p class="intro">Fine-tune your content to resonate with search algorithms and your audience alike.</p>
+<ul class="tools"><li class="tool" id="t-1kl8ji" data-cats="content-optimization" data-tags="">
+<a class="go" href="https://www.clearscope.io/" target="_blank" rel="noopener"><span class="host">clearscope.io</span><span class="name">Clearscope</span></a>
+<p>Clearscope is the best-in-class SEO content optimization platform that drives search traffic.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Clearscope">Save</button></li>
+<li class="tool" id="t-1qrvud2" data-cats="content-optimization" data-tags="">
+<a class="go" href="https://surferseo.com/" target="_blank" rel="noopener"><span class="host">surferseo.com</span><span class="name">SurferSEO</span></a>
+<p>Don&#39;t leave your SEO strategy up to chance. Surfer will give you a SEO workflow to boost your organic traffic, increase your visibility, and improve your rank.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SurferSEO">Save</button></li>
+<li class="tool" id="t-edpxzc" data-cats="content-optimization" data-tags="">
+<a class="go" href="https://neuronwriter.com/" target="_blank" rel="noopener"><span class="host">neuronwriter.com</span><span class="name">NeuronWriter</span></a>
+<p>Optimize your website content so Google adores it.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save NeuronWriter">Save</button></li>
+<li class="tool" id="t-90z42v" data-cats="content-optimization" data-tags="open-source">
+<a class="go" href="https://github.com/hilmanski/contentswift" target="_blank" rel="noopener"><span class="host">github.com</span><span class="name">ContentSwift</span></a>
+<p>An open source content research/optimization tool for SEO.</p>
+<div class="meta"><span class="tag">Open source</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save ContentSwift">Save</button></li>
+<li class="tool" id="t-hb0wdc" data-cats="content-optimization" data-tags="ai">
+<a class="go" href="https://www.marketmuse.com/" target="_blank" rel="noopener"><span class="host">marketmuse.com</span><span class="name">Market Muse</span></a>
+<p>Our AI analyzes your entire website to give you personalized, objective insights so you can confidently plan better and faster.</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Market Muse">Save</button></li>
+<li class="tool" id="t-9yqvji" data-cats="content-optimization" data-tags="">
+<a class="go" href="https://www.frase.io/" target="_blank" rel="noopener"><span class="host">frase.io</span><span class="name">Frase io</span></a>
+<p>Frase is the fastest and easiest way to create content that ranks on Google.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Frase io">Save</button></li>
+<li class="tool" id="t-5rkxqr" data-cats="content-optimization" data-tags="ai">
+<a class="go" href="https://www.growthbarseo.com/" target="_blank" rel="noopener"><span class="host">growthbarseo.com</span><span class="name">GrowthBar</span></a>
+<p>Write and optimize SEO-friendly blog content. 10x faster with GrowthBar’s AI.</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save GrowthBar">Save</button></li>
+<li class="tool" id="t-1ivrgeo" data-cats="content-optimization" data-tags="">
+<a class="go" href="https://lsigraph.com/" target="_blank" rel="noopener"><span class="host">lsigraph.com</span><span class="name">LSIGraph</span></a>
+<p>Write SEO content with confidence and 10X Your site&#39;s traffic.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save LSIGraph">Save</button></li>
+<li class="tool" id="t-1lwuqii" data-cats="content-optimization" data-tags="">
+<a class="go" href="https://yoast.com/" target="_blank" rel="noopener"><span class="host">yoast.com</span><span class="name">Yoast SEO</span></a>
+<p>WordPress plugin for SEO optimization of posts and pages.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Yoast SEO">Save</button></li>
+<li class="tool" id="t-1peli75" data-cats="content-optimization" data-tags="free ai">
+<a class="go" href="https://searchsocket.com/" target="_blank" rel="noopener"><span class="host">searchsocket.com</span><span class="name">SearchSocket</span></a>
+<p>A free AI-powered tool that provides real-time SEO suggestions to improve content alignment with Google&#39;s guidelines.</p>
+<div class="meta"><span class="tag">Free</span><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SearchSocket">Save</button></li>
+<li class="tool" id="t-bmxlhy" data-cats="content-optimization" data-tags="ai">
+<a class="go" href="https://blogbud.ai" target="_blank" rel="noopener"><span class="host">blogbud.ai</span><span class="name">BlogBud AI</span></a>
+<p>Generate SEO-optimized articles and export directly to your CMS (WordPress, Webflow, Ghost, Shopify)</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save BlogBud AI">Save</button></li>
+<li class="tool" id="t-1udb8lk" data-cats="content-optimization" data-tags="ai">
+<a class="go" href="https://gracker.ai/" target="_blank" rel="noopener"><span class="host">gracker.ai</span><span class="name">GrackerAI</span></a>
+<p>AI Editorial and Programtic SEO solution for B2B Cybersecurity SaaS companies.</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save GrackerAI">Save</button></li></ul></section>
+<section class="group" id="rank-tracking"><h2>Rank Tracking</h2><p class="intro">Monitor your website&#39;s position in search results and gauge your SEO strategies&#39; effectiveness.</p>
+<ul class="tools"><li class="tool" id="t-1azzw1r" data-cats="rank-tracking" data-tags="open-source">
+<a class="go" href="https://docs.serpbear.com/" target="_blank" rel="noopener"><span class="host">docs.serpbear.com</span><span class="name">SerpBear</span></a>
+<p>An open source search engine position tracking app.</p>
+<div class="meta"><span class="tag">Open source</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SerpBear">Save</button></li>
+<li class="tool" id="t-3q0apc" data-cats="rank-tracking" data-tags="">
+<a class="go" href="https://serpwatch.io/" target="_blank" rel="noopener"><span class="host">serpwatch.io</span><span class="name">SERPWatcher</span></a>
+<p>The most advanced rank tracker for marketers and agencies.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SERPWatcher">Save</button></li>
+<li class="tool" id="t-1dfxtpb" data-cats="rank-tracking" data-tags="">
+<a class="go" href="https://www.accuranker.com/" target="_blank" rel="noopener"><span class="host">accuranker.com</span><span class="name">AccuRanker</span></a>
+<p>The world&#39;s fastest &amp; most accurate rank tracker.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save AccuRanker">Save</button></li>
+<li class="tool" id="t-1gizgqg" data-cats="rank-tracking" data-tags="">
+<a class="go" href="https://nightwatch.io/" target="_blank" rel="noopener"><span class="host">nightwatch.io</span><span class="name">Nightwatch</span></a>
+<p>Nightwatch is a cloud-based SEO and analytics tool that focuses on rank tracking and reporting.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Nightwatch">Save</button></li>
+<li class="tool" id="t-1ad7luu" data-cats="rank-tracking" data-tags="">
+<a class="go" href="https://www.daxrm.com/integrations/rank-tracker/" target="_blank" rel="noopener"><span class="host">daxrm.com</span><span class="name">DAXRM</span></a>
+<p>Real-time SEO keyword rank tracking with multiple locations and devices</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save DAXRM">Save</button></li></ul></section>
+<section class="group" id="technical-seo"><h2>Technical SEO</h2><p class="intro">Ensure your website&#39;s foundation is solid for search engines and user experience.</p>
+<ul class="tools"><li class="tool" id="t-g0xae2" data-cats="technical-seo seo-analytics" data-tags="free">
+<a class="go" href="https://search.google.com/search-console/about" target="_blank" rel="noopener"><span class="host">search.google.com</span><span class="name">Google Search Console</span></a>
+<p>Free tool from Google to monitor and maintain site&#39;s presence in Google Search results.</p>
+<div class="meta"><span class="tag">Free</span><span class="also">Also in <a href="#seo-analytics">SEO Analytics</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Google Search Console">Save</button></li>
+<li class="tool" id="t-cxc2" data-cats="technical-seo analysis-and-site-auditing" data-tags="">
+<a class="go" href="https://www.screamingfrog.co.uk/seo-spider/#spider-features" target="_blank" rel="noopener"><span class="host">screamingfrog.co.uk</span><span class="name">Screaming Frog SEO Spider</span></a>
+<p>SEO Spider is a website crawler that helps you improve onsite SEO by auditing for common SEO issues.</p>
+<div class="meta"><span class="also">Also in <a href="#analysis-and-site-auditing">Analysis and Site Auditing</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Screaming Frog SEO Spider">Save</button></li>
+<li class="tool" id="t-2i0pqu" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://site-analyzer.pro/" target="_blank" rel="noopener"><span class="host">site-analyzer.pro</span><span class="name">SiteAnalyzer</span></a>
+<p>Scan your websites and get detailed information about each page.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SiteAnalyzer">Save</button></li>
+<li class="tool" id="t-1isif8" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://screpy.com/" target="_blank" rel="noopener"><span class="host">screpy.com</span><span class="name">Screpy</span></a>
+<p>Stop worrying about missing important website metrics or checking multiple platforms!</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Screpy">Save</button></li>
+<li class="tool" id="t-jsk5w8" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://sitebulb.com/" target="_blank" rel="noopener"><span class="host">sitebulb.com</span><span class="name">Sitebulb</span></a>
+<p>The website auditing tool for SEO consultants and agencies.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Sitebulb">Save</button></li>
+<li class="tool" id="t-k8z3ep" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://moz.com/tools/onpage-grader" target="_blank" rel="noopener"><span class="host">moz.com</span><span class="name">Moz On-Page Grader</span></a>
+<p>Analyzes individual page optimization.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Moz On-Page Grader">Save</button></li>
+<li class="tool" id="t-1xnc9np" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://www.browseo.net" target="_blank" rel="noopener"><span class="host">browseo.net</span><span class="name">BROWSEO</span></a>
+<p>See your site through the eyes of a search engine. BROWSEO gives you the type of x-ray vision that search engines have.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save BROWSEO">Save</button></li>
+<li class="tool" id="t-164hvm6" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://linkok.com" target="_blank" rel="noopener"><span class="host">linkok.com</span><span class="name">linkok.com</span></a>
+<p>A modern broken link checker.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save linkok.com">Save</button></li>
+<li class="tool" id="t-1541ls6" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://pressproxy.io/" target="_blank" rel="noopener"><span class="host">pressproxy.io</span><span class="name">PressProxy</span></a>
+<p>No-code tool to serve blog.domain.tld on domain.tld/blog using Cloudflare Workers.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save PressProxy">Save</button></li>
+<li class="tool" id="t-13hw4ya" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://wizardstool.com/" target="_blank" rel="noopener"><span class="host">wizardstool.com</span><span class="name">Wizardstool</span></a>
+<p>A tool to check broken links.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Wizardstool">Save</button></li>
+<li class="tool" id="t-yj9dja" data-cats="technical-seo" data-tags="open-source">
+<a class="go" href="https://seonaut.org" target="_blank" rel="noopener"><span class="host">seonaut.org</span><span class="name">SEOnaut</span></a>
+<p>Open source technical SEO auditing tool.</p>
+<div class="meta"><span class="tag">Open source</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEOnaut">Save</button></li>
+<li class="tool" id="t-u07av1" data-cats="technical-seo" data-tags="free">
+<a class="go" href="https://www.siteliner.com/" target="_blank" rel="noopener"><span class="host">siteliner.com</span><span class="name">Siteliner</span></a>
+<p>Siteliner is a free tool that helps identify duplicate content, broken links, and other issues that affect your site&#39;s quality and search engine rankings.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Siteliner">Save</button></li>
+<li class="tool" id="t-1vft2dw" data-cats="technical-seo" data-tags="free ai">
+<a class="go" href="https://seocheck-ai.com/free-seo-check" target="_blank" rel="noopener"><span class="host">seocheck-ai.com</span><span class="name">SEOCheck-AI</span></a>
+<p>Free online audit scanner inspecting robots.txt AI bot directives, Core Web Vitals, and structured data schemas.</p>
+<div class="meta"><span class="tag">Free</span><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEOCheck-AI">Save</button></li>
+<li class="tool" id="t-jbh4hp" data-cats="technical-seo" data-tags="">
+<a class="go" href="https://quicksummit.net/shopify-redirect-map-builder/" target="_blank" rel="noopener"><span class="host">quicksummit.net</span><span class="name">QuickSummit Shopify Redirect Map Builder</span></a>
+<p>Matches old product paths to Shopify handles by SKU and exports a draft redirect CSV plus a separate review list.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save QuickSummit Shopify Redirect Map Builder">Save</button></li></ul></section>
+<section class="group" id="local-seo"><h2>Local SEO</h2><p class="intro">Boost your local presence and connect with audiences in your community.</p>
+<ul class="tools"><li class="tool" id="t-us82b9" data-cats="local-seo" data-tags="">
+<a class="go" href="https://www.brightlocal.com/local-seo-tools/" target="_blank" rel="noopener"><span class="host">brightlocal.com</span><span class="name">BrightLocal</span></a>
+<p>The complete platform to monitor, audit, and improve local SEO.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save BrightLocal">Save</button></li>
+<li class="tool" id="t-g6q1qt" data-cats="local-seo" data-tags="">
+<a class="go" href="https://whitespark.ca/" target="_blank" rel="noopener"><span class="host">whitespark.ca</span><span class="name">Whitespark</span></a>
+<p>Everything you need for better local SEO.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Whitespark">Save</button></li>
+<li class="tool" id="t-1jf5bv2" data-cats="local-seo" data-tags="">
+<a class="go" href="https://www.localfalcon.com/" target="_blank" rel="noopener"><span class="host">localfalcon.com</span><span class="name">LocalFalcon</span></a>
+<p>The most accurate local rank tracker.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save LocalFalcon">Save</button></li>
+<li class="tool" id="t-cifwcg" data-cats="local-seo" data-tags="">
+<a class="go" href="https://gridmybusiness.com/" target="_blank" rel="noopener"><span class="host">gridmybusiness.com</span><span class="name">Grid My Business</span></a>
+<p>The quickest way to discover your local visibility.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Grid My Business">Save</button></li>
+<li class="tool" id="t-k82ssn" data-cats="local-seo" data-tags="">
+<a class="go" href="https://moz.com/products/local" target="_blank" rel="noopener"><span class="host">moz.com</span><span class="name">Moz Local</span></a>
+<p>Maximize your online visibility with Moz&#39;s powerful local SEO and reputation management tool.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Moz Local">Save</button></li></ul></section>
+<section class="group" id="seo-analytics"><h2>SEO Analytics</h2>
+<ul class="tools"><li class="tool" id="t-kei48m" data-cats="seo-analytics" data-tags="">
+<a class="go" href="https://seogets.com/" target="_blank" rel="noopener"><span class="host">seogets.com</span><span class="name">SEO Gets</span></a>
+<p>Privacy-focused analytics tool built to replace Google Search Console for Agencies and Affiliates.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEO Gets">Save</button></li>
+<li class="tool" id="t-1alozds" data-cats="seo-analytics" data-tags="free">
+<a class="go" href="https://vaneform.com/" target="_blank" rel="noopener"><span class="host">vaneform.com</span><span class="name">Vaneform</span></a>
+<p>Free website traffic checker for monthly visitors, traffic sources, and geo.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Vaneform">Save</button></li></ul><p class="moved">Listed above and also useful here: <a href="#t-g0xae2">Google Search Console</a></p></section>
+<section class="group" id="seo-browser-extensions"><h2>SEO Browser Extensions</h2><p class="intro">Equip your browser with tools for quick and efficient SEO insights on the go.</p>
+<ul class="tools"><li class="tool" id="t-1j1dlbo" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/seo-minion/giihipjfimkajhlcilipnjeohabimjhi" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">SEO Minion</span></a>
+<p>SEO Minion helps you in your daily SEO tasks such as On-Page SEO analysis, Broken Link Checking, SERP Preview and more.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEO Minion">Save</button></li>
+<li class="tool" id="t-uv4d6" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://www.seoquake.com/index.html" target="_blank" rel="noopener"><span class="host">seoquake.com</span><span class="name">SEOquake</span></a>
+<p>A powerful SEO toolbox for your browser.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEOquake">Save</button></li>
+<li class="tool" id="t-1736js6" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://www.woorank.com/en/privacy" target="_blank" rel="noopener"><span class="host">woorank.com</span><span class="name">Woorank</span></a>
+<p>Run your Review today to get an instant website analysis and learn what you need to do to improve.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Woorank">Save</button></li>
+<li class="tool" id="t-sd60u4" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://surferseo.com/keyword-surfer-extension/" target="_blank" rel="noopener"><span class="host">surferseo.com</span><span class="name">Keyword Surfer</span></a>
+<p>Chrome Extension for content and keyword research.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Keyword Surfer">Save</button></li>
+<li class="tool" id="t-8myiph" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://moz.com/products/pro/seo-toolbar" target="_blank" rel="noopener"><span class="host">moz.com</span><span class="name">MozBar</span></a>
+<p>Provides instant metrics for any page or SERP.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save MozBar">Save</button></li>
+<li class="tool" id="t-nhuerc" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/ahrefs-seo-toolbar-on-pag/hgmoccdbjhknikckedaaebbpdeebhiei" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">Ahrefs&#39; SEO Toolbar</span></a>
+<p>On-page SEO report, broken link checker, redirect tracer, and country changer for search results in one extension.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Ahrefs&#39; SEO Toolbar">Save</button></li>
+<li class="tool" id="t-19aomja" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/redirect-path/aomidfkchockcldhbkggjokdkkebmdll?hl=en" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">Redirect Path</span></a>
+<p>The HTTP header &amp; redirect checker for SEO.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Redirect Path">Save</button></li>
+<li class="tool" id="t-yvl4c7" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef?hl=en" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">META SEO inspector</span></a>
+<p>Easily inspect the meta data found inside web pages, find issues and get advice to fix them.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save META SEO inspector">Save</button></li>
+<li class="tool" id="t-bn3yfw" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/similarweb-traffic-rank-w/hoklmmgfnpapgjgcpechhaamimifchmp?hl=en" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">Similarweb</span></a>
+<p>Instant website analysis, including site rank, site traffic, sources and geography.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Similarweb">Save</button></li>
+<li class="tool" id="t-134s7vm" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">MST SERP Counter</span></a>
+<p>SERP Counter gives accurate search results of a searched keyword. We can see the position, result, and rank.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save MST SERP Counter">Save</button></li>
+<li class="tool" id="t-hw8m6w" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/textoptimizer/fdbbkmpdjmpnebmdgbhcodhlafiicnkd" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">TextOptimizer</span></a>
+<p>It analyzes search results for relevant terms and extracts “intent tables” to suggest other words that you can use in your copy “to better match search engines’ expectations.”</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save TextOptimizer">Save</button></li>
+<li class="tool" id="t-fsvyrb" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/seo-search-simulator-by-n/edfjfgjklednkencfhnokmkajbgfhpon?hl=en" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">SEO Search Simulator</span></a>
+<p>With this extension, you can emulate Google searches from any location and check if a particular URL ranks in the top 100 results.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SEO Search Simulator">Save</button></li>
+<li class="tool" id="t-1sf3pz3" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/buzzsumo/phpihcpfhciibkmlllgcjkbmhhpcaojc?hl=en" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">BuzzSumo</span></a>
+<p>Browser Extension that packs a punch when it comes to content research, link analysis, and social media investigation.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save BuzzSumo">Save</button></li>
+<li class="tool" id="t-ohc05b" data-cats="seo-browser-extensions" data-tags="extension">
+<a class="go" href="https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk" target="_blank" rel="noopener"><span class="host">chrome.google.com</span><span class="name">Google Lighthouse</span></a>
+<p>Browser Extension that offers detailed reports and actionable tips for enhancing your site&#39;s SEO performance such as Page load speeds, Accessibility, SEO and more.</p>
+<div class="meta"><span class="tag">Browser extension</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Google Lighthouse">Save</button></li></ul></section>
+<section class="group" id="validator--checker"><h2>Validator / Checker</h2>
+<ul class="tools"><li class="tool" id="t-1atbnsj" data-cats="validator--checker" data-tags="">
+<a class="go" href="https://www.brokenlinkcheck.com/" target="_blank" rel="noopener"><span class="host">brokenlinkcheck.com</span><span class="name">Broken Link Checker</span></a>
+<p>Detects and reports broken links on websites.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Broken Link Checker">Save</button></li>
+<li class="tool" id="t-atc520" data-cats="validator--checker" data-tags="">
+<a class="go" href="https://support.google.com/webmasters/answer/6062598?hl=en" target="_blank" rel="noopener"><span class="host">support.google.com</span><span class="name">Robots.txt Checker</span></a>
+<p>Checks robots.txt files for errors.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Robots.txt Checker">Save</button></li>
+<li class="tool" id="t-yflbwy" data-cats="validator--checker rich-snippets-and-structured-data" data-tags="">
+<a class="go" href="https://search.google.com/test/rich-results" target="_blank" rel="noopener"><span class="host">search.google.com</span><span class="name">Lighthouse Rich Result Checker</span></a>
+<p>Tests whether your website is eligible for rich results in Google Search.</p>
+<div class="meta"><span class="also">Also in <a href="#rich-snippets-and-structured-data">Rich Snippets and Structured Data</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Lighthouse Rich Result Checker">Save</button></li>
+<li class="tool" id="t-1kc9n3i" data-cats="validator--checker" data-tags="">
+<a class="go" href="https://www.xml-sitemaps.com/validate-xml-sitemap.html" target="_blank" rel="noopener"><span class="host">xml-sitemaps.com</span><span class="name">XML Sitemap Checker</span></a>
+<p>Validates XML sitemaps for errors.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save XML Sitemap Checker">Save</button></li>
+<li class="tool" id="t-1prbd36" data-cats="validator--checker" data-tags="free ai">
+<a class="go" href="https://staila.app/ai-crawler-checker?utm_source=github-touhidshaikh&amp;utm_medium=github&amp;utm_campaign=staila" target="_blank" rel="noopener"><span class="host">staila.app</span><span class="name">Staila AI Crawler Checker</span></a>
+<p>Shows whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot, PerplexityBot and five other AI agents off a site. Free, no sign-up.</p>
+<div class="meta"><span class="tag">Free</span><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Staila AI Crawler Checker">Save</button></li></ul></section>
+<section class="group" id="analysis-and-site-auditing"><h2>Analysis and Site Auditing</h2>
+<ul class="tools"><li class="tool" id="t-145rsb3" data-cats="analysis-and-site-auditing" data-tags="">
+<a class="go" href="https://raventools.com/" target="_blank" rel="noopener"><span class="host">raventools.com</span><span class="name">Raven Tools</span></a>
+<p>SEO software focused on site audits and rank tracking.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Raven Tools">Save</button></li>
+<li class="tool" id="t-15wcpl6" data-cats="analysis-and-site-auditing" data-tags="">
+<a class="go" href="https://www.seobility.net/en/" target="_blank" rel="noopener"><span class="host">seobility.net</span><span class="name">Seobility</span></a>
+<p>All-in-one SEO software including crawler, rank tracker, backlink checker, and reporting tools.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Seobility">Save</button></li>
+<li class="tool" id="t-1ng8e8" data-cats="analysis-and-site-auditing" data-tags="">
+<a class="go" href="https://www.woorank.com/pt/" target="_blank" rel="noopener"><span class="host">woorank.com</span><span class="name">Woorank</span></a>
+<p>Tests your website according to more than 70 SEO criteria.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Woorank">Save</button></li></ul><p class="moved">Listed above and also useful here: <a href="#t-x54q6b">Ubersuggest</a>, <a href="#t-cxc2">Screaming Frog SEO Spider</a></p></section>
+<section class="group" id="content-and-social-media"><h2>Content and Social Media</h2>
+<ul class="tools"><li class="tool" id="t-1s7ld3q" data-cats="content-and-social-media" data-tags="">
+<a class="go" href="https://app.buzzsumo.com" target="_blank" rel="noopener"><span class="host">app.buzzsumo.com</span><span class="name">Buzzsumo</span></a>
+<p>Analyze which content performs best for any topic or competition.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Buzzsumo">Save</button></li>
+<li class="tool" id="t-a09em3" data-cats="content-and-social-media" data-tags="">
+<a class="go" href="https://app.contentstudio.io" target="_blank" rel="noopener"><span class="host">app.contentstudio.io</span><span class="name">ContentStudio</span></a>
+<p>Discover niche-relevant content and share it on your social media channels.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save ContentStudio">Save</button></li>
+<li class="tool" id="t-192gkez" data-cats="content-and-social-media keyword-and-competitor-research" data-tags="">
+<a class="go" href="http://www.similarweb.com/" target="_blank" rel="noopener"><span class="host">similarweb.com</span><span class="name">SimilarWeb</span></a>
+<p>Discover your world rank and get information about traffic and referrals.</p>
+<div class="meta"><span class="also">Also in <a href="#keyword-and-competitor-research">Keyword and Competitor Research</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SimilarWeb">Save</button></li>
+<li class="tool" id="t-1j08lua" data-cats="content-and-social-media" data-tags="ai">
+<a class="go" href="https://searchattention.com" target="_blank" rel="noopener"><span class="host">searchattention.com</span><span class="name">SearchAttention</span></a>
+<p>Optimize your content for AI Search Engines like Google AI Overview, Perplexity or SearchGPT.</p>
+<div class="meta"><span class="tag">AI</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SearchAttention">Save</button></li></ul></section>
+<section class="group" id="documentation-and-guidelines"><h2>Documentation and Guidelines</h2>
+<ul class="tools"><li class="tool" id="t-1wi3aqm" data-cats="documentation-and-guidelines" data-tags="">
+<a class="go" href="http://applinks.org/documentation/" target="_blank" rel="noopener"><span class="host">applinks.org</span><span class="name">Applinks Documentation</span></a>
+<p>Use meta tags to create deep links for your apps.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Applinks Documentation">Save</button></li>
+<li class="tool" id="t-qthsb4" data-cats="documentation-and-guidelines" data-tags="">
+<a class="go" href="https://support.google.com/webmasters/answer/35769" target="_blank" rel="noopener"><span class="host">support.google.com</span><span class="name">Diretrizes para Webmasters</span></a>
+<p>Google guidelines for webmasters.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Diretrizes para Webmasters">Save</button></li>
+<li class="tool" id="t-qfiz0f" data-cats="documentation-and-guidelines" data-tags="">
+<a class="go" href="http://opengraphprotocol.org/" target="_blank" rel="noopener"><span class="host">opengraphprotocol.org</span><span class="name">Open Graph Protocol</span></a>
+<p>Meta tags protocol used by Facebook.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Open Graph Protocol">Save</button></li>
+<li class="tool" id="t-w6klvo" data-cats="documentation-and-guidelines" data-tags="">
+<a class="go" href="https://developers.google.com/structured-data/slsb-overview" target="_blank" rel="noopener"><span class="host">developers.google.com</span><span class="name">Sitelinks Search Box</span></a>
+<p>Everything you want to know about the search box.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Sitelinks Search Box">Save</button></li></ul></section>
+<section class="group" id="keyword-and-competitor-research"><h2>Keyword and Competitor Research</h2>
+<ul class="tools"><li class="tool" id="t-1h99b5o" data-cats="keyword-and-competitor-research" data-tags="">
+<a class="go" href="http://openlinkprofiler.org/" target="_blank" rel="noopener"><span class="host">openlinkprofiler.org</span><span class="name">Open Link Profiler</span></a>
+<p>Discover who is creating backlinks to your site.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Open Link Profiler">Save</button></li></ul><p class="moved">Listed above and also useful here: <a href="#t-16mta0x">Ahrefs</a>, <a href="#t-1e7jbar">SEMrush</a>, <a href="#t-ycq8bw">Keyword Tool</a>, <a href="#t-192gkez">SimilarWeb</a></p></section>
+<section class="group" id="performance-and-speed"><h2>Performance and Speed</h2>
+<ul class="tools"><li class="tool" id="t-b9qas2" data-cats="performance-and-speed" data-tags="">
+<a class="go" href="https://www.google.com/webmasters/tools/mobile-friendly" target="_blank" rel="noopener"><span class="host">google.com</span><span class="name">Google Mobile Friendly Test</span></a>
+<p>Test your site’s mobile compatibility according to Google.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Google Mobile Friendly Test">Save</button></li>
+<li class="tool" id="t-ezwpnl" data-cats="performance-and-speed" data-tags="">
+<a class="go" href="https://developers.google.com/speed/pagespeed/insights/" target="_blank" rel="noopener"><span class="host">developers.google.com</span><span class="name">Google PageSpeed Insights</span></a>
+<p>Test your website&#39;s performance and get optimization tips.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Google PageSpeed Insights">Save</button></li>
+<li class="tool" id="t-uxyzwm" data-cats="performance-and-speed miscellaneous-tools" data-tags="">
+<a class="go" href="https://gtmetrix.com/" target="_blank" rel="noopener"><span class="host">gtmetrix.com</span><span class="name">GTMetrix</span></a>
+<p>Measure your site’s Page Load Time, Total Page Size, and Total Requests.</p>
+<div class="meta"><span class="also">Also in <a href="#miscellaneous-tools">Miscellaneous Tools</a></span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save GTMetrix">Save</button></li>
+<li class="tool" id="t-xcyf18" data-cats="performance-and-speed" data-tags="">
+<a class="go" href="https://loader.io/" target="_blank" rel="noopener"><span class="host">loader.io</span><span class="name">Loader.io</span></a>
+<p>Cloud-based load testing.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Loader.io">Save</button></li>
+<li class="tool" id="t-6d4hgk" data-cats="performance-and-speed" data-tags="">
+<a class="go" href="http://www.webpagetest.org/" target="_blank" rel="noopener"><span class="host">webpagetest.org</span><span class="name">WebPageTest</span></a>
+<p>Test your website’s performance and loading speed.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save WebPageTest">Save</button></li></ul></section>
+<section class="group" id="rich-snippets-and-structured-data"><h2>Rich Snippets and Structured Data</h2>
+<ul class="tools"><li class="tool" id="t-1b5uz2o" data-cats="rich-snippets-and-structured-data" data-tags="">
+<a class="go" href="https://foxmaya.com/tools/faq-schema-generator" target="_blank" rel="noopener"><span class="host">foxmaya.com</span><span class="name">FAQ Schema Generator</span></a>
+<p>Instantly generate FAQ structured data to improve your click-through rate.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save FAQ Schema Generator">Save</button></li>
+<li class="tool" id="t-u4dskd" data-cats="rich-snippets-and-structured-data" data-tags="">
+<a class="go" href="https://www.jamesdflynn.com/json-ld-schema-generator/" target="_blank" rel="noopener"><span class="host">jamesdflynn.com</span><span class="name">JSON-LD Schema Markup Generator</span></a>
+<p>A utility to build schema markup using JSON-LD.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save JSON-LD Schema Markup Generator">Save</button></li>
+<li class="tool" id="t-15gn20j" data-cats="rich-snippets-and-structured-data" data-tags="">
+<a class="go" href="https://developers.facebook.com/tools/debug/" target="_blank" rel="noopener"><span class="host">developers.facebook.com</span><span class="name">Open Graph Debugger</span></a>
+<p>Debug Open Graph metadata.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Open Graph Debugger">Save</button></li>
+<li class="tool" id="t-1ni0osb" data-cats="rich-snippets-and-structured-data" data-tags="">
+<a class="go" href="http://schema.org/docs/full.html" target="_blank" rel="noopener"><span class="host">schema.org</span><span class="name">Schema.org Full List Documentation</span></a>
+<p>Full list of schema.org recipes for implementing structured data.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Schema.org Full List Documentation">Save</button></li>
+<li class="tool" id="t-1bhrecq" data-cats="rich-snippets-and-structured-data" data-tags="free">
+<a class="go" href="https://www.spokesx.com/tools/video-chapters-og-social-card-generator" target="_blank" rel="noopener"><span class="host">spokesx.com</span><span class="name">SpokesX Video Chapters &amp; OG Social Card Generator</span></a>
+<p>Free browser-based Open Graph og:video, X player card, mobile title truncation, and YouTube 00:00 chapter timestamp validator and HTML meta generator.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save SpokesX Video Chapters &amp; OG Social Card Generator">Save</button></li></ul><p class="moved">Listed above and also useful here: <a href="#t-yflbwy">Lighthouse Rich Result Checker</a></p></section>
+<section class="group" id="articles-and-ebooks"><h2>Articles and eBooks</h2>
+<ul class="tools"><li class="tool" id="t-uc0d0" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="http://materiais.resultadosdigitais.com.br/guia-completo-seo" target="_blank" rel="noopener"><span class="host">materiais.resultadosdigitais.com.br</span><span class="name">eBook O Guia Completo de SEO em 2015 e Além</span></a>
+<p>Ebook about SEO written in Portuguese.</p>
+<div class="meta"><span class="tag">In Portuguese</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save eBook O Guia Completo de SEO em 2015 e Além">Save</button></li>
+<li class="tool" id="t-vzj952" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="http://blog.popupdesign.com.br/schema-org-dando-significado-ao-conteudo-na-internet" target="_blank" rel="noopener"><span class="host">blog.popupdesign.com.br</span><span class="name">Schema.org – Dando Significado ao Conteúdo na Internet</span></a>
+<p>Blog post about schema.org implementation.</p>
+<div class="meta"><span class="tag">In Portuguese</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Schema.org – Dando Significado ao Conteúdo na Internet">Save</button></li>
+<li class="tool" id="t-195eoe8" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://mention.com/en/blog/competitor-seo-tools/" target="_blank" rel="noopener"><span class="host">mention.com</span><span class="name">15 Awesome SEO Tools to Spy on Your Competitors</span></a>
+<p>Explore SEO tools for analyzing competitors.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save 15 Awesome SEO Tools to Spy on Your Competitors">Save</button></li>
+<li class="tool" id="t-1mqnjcx" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://moz.com/blog/faster-sites-beyond-pagespeed-insights" target="_blank" rel="noopener"><span class="host">moz.com</span><span class="name">Faster Sites: Beyond PageSpeed Insights</span></a>
+<p>How to make your website load faster.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Faster Sites: Beyond PageSpeed Insights">Save</button></li>
+<li class="tool" id="t-mhruvn" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://www.shopify.com/retail/119916611-how-online-reviews-impact-local-seo-and-why-they-matter-to-your-bottom-line" target="_blank" rel="noopener"><span class="host">shopify.com</span><span class="name">How Online Reviews Impact Local SEO</span></a>
+<p>Explore how reviews affect local SEO.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save How Online Reviews Impact Local SEO">Save</button></li>
+<li class="tool" id="t-1dchm9f" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://moz.com/blog/rank-in-2018-seo-checklist" target="_blank" rel="noopener"><span class="host">moz.com</span><span class="name">How to Rank in 2018: The SEO Checklist</span></a>
+<p>SEO checklist for ranking in Google.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save How to Rank in 2018: The SEO Checklist">Save</button></li>
+<li class="tool" id="t-t0gt8r" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://www.semrush.com/blog/schema-markup-for-company-corporations" target="_blank" rel="noopener"><span class="host">semrush.com</span><span class="name">How to Write Great Schema Markup for Your Company</span></a>
+<p>SEMrush guide on writing effective schema markup.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save How to Write Great Schema Markup for Your Company">Save</button></li>
+<li class="tool" id="t-l1u36v" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://www.git-tower.com/blog/seo-for-developers/" target="_blank" rel="noopener"><span class="host">git-tower.com</span><span class="name">Mastering SEO for Developers</span></a>
+<p>How developers can optimize websites for SEO.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Mastering SEO for Developers">Save</button></li>
+<li class="tool" id="t-8u3aup" data-cats="articles-and-ebooks" data-tags="">
+<a class="go" href="https://backlinko.com/seo-this-year" target="_blank" rel="noopener"><span class="host">backlinko.com</span><span class="name">The Definitive Guide to SEO for this year</span></a>
+<p>Comprehensive SEO guide for 2024.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save The Definitive Guide to SEO for this year">Save</button></li></ul></section>
+<section class="group" id="miscellaneous-tools"><h2>Miscellaneous Tools</h2><p class="intro">Explore a diverse range of tools for those niche tasks and unique SEO challenges.</p>
+<ul class="tools"><li class="tool" id="t-1v0ouih" data-cats="miscellaneous-tools" data-tags="">
+<a class="go" href="https://tools.pingdom.com/" target="_blank" rel="noopener"><span class="host">tools.pingdom.com</span><span class="name">Pingdom</span></a>
+<p>Tests website load time and gives performance analysis.</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save Pingdom">Save</button></li>
+<li class="tool" id="t-1ejuvpk" data-cats="miscellaneous-tools" data-tags="">
+<a class="go" href="https://www.debugbear.com/test/website-speed" target="_blank" rel="noopener"><span class="host">debugbear.com</span><span class="name">DebugBear</span></a>
+<p>Runs a page speed analysis and reports Google CrUX data</p>
+<div class="meta"></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save DebugBear">Save</button></li>
+<li class="tool" id="t-19rvahe" data-cats="miscellaneous-tools" data-tags="free">
+<a class="go" href="https://musetool.online" target="_blank" rel="noopener"><span class="host">musetool.online</span><span class="name">MuseTool</span></a>
+<p>1,092 free online tools including SEO tools, calculators, converters, image tools and text tools that run in the browser, no signup.</p>
+<div class="meta"><span class="tag">Free</span></div>
+<button class="save" type="button" aria-pressed="false" aria-label="Save MuseTool">Save</button></li></ul><p class="moved">Listed above and also useful here: <a href="#t-uxyzwm">GTMetrix</a></p></section>
+</div></div></div>
+
+<section class="bench" id="workbench"><div class="wrap">
+<h2>Do the quick jobs right here</h2>
+<p class="lead">Four small tools that run in your browser. Nothing you type is sent anywhere.</p>
+<div class="tabs" role="tablist" aria-label="Workbench tools">
+<button role="tab" type="button" id="tab-snippet" aria-controls="p-snippet" aria-selected="true">Search snippet</button>
+<button role="tab" type="button" id="tab-page" aria-controls="p-page" aria-selected="false" tabindex="-1">Page check</button>
+<button role="tab" type="button" id="tab-robots" aria-controls="p-robots" aria-selected="false" tabindex="-1">robots.txt</button>
+<button role="tab" type="button" id="tab-schema" aria-controls="p-schema" aria-selected="false" tabindex="-1">Structured data</button></div>
+
+<div class="pane" role="tabpanel" id="p-snippet" aria-labelledby="tab-snippet"><div>
+<div class="f"><label for="s-title">Page title</label><input id="s-title" value="How to Find Broken Links on Your Website (Free Methods)"><div class="meter" id="m-title"><i></i></div><span class="hint" id="h-title"></span></div>
+<div class="f"><label for="s-url">Page address</label><input id="s-url" value="https://example.com/guides/broken-links"></div>
+<div class="f"><label for="s-desc">Meta description</label><textarea id="s-desc" rows="4">Broken links cost you visitors and crawl budget. Find every one with these free checkers, then fix them in the right order.</textarea><div class="meter" id="m-desc"><i></i></div><span class="hint" id="h-desc"></span></div>
+</div><div>
+<div class="seg" role="group" aria-label="Preview size"><button type="button" data-dev="d" aria-pressed="true">Desktop</button><button type="button" data-dev="m" aria-pressed="false">Mobile</button></div>
+<div class="serp" id="serp"><div id="v-url"></div><b id="v-title"></b><p id="v-desc"></p></div>
+<p class="hint">Cut-off points are estimates. Google changes them and often rewrites titles and descriptions.</p>
+<pre id="o-snippet"></pre><div><button class="btn" type="button" data-copy="o-snippet">Copy tags</button></div>
+</div></div>
+
+<div class="pane" role="tabpanel" id="p-page" aria-labelledby="tab-page" hidden><div>
+<div class="f"><label for="c-html">Paste the page's HTML source</label><textarea id="c-html" rows="16" spellcheck="false" placeholder="In your browser, open the page, press Ctrl+U, copy everything and paste it here"></textarea></div>
+<div><button class="btn line" type="button" id="c-sample">Load an example with problems</button></div>
+</div><div><div class="score" id="c-score" role="status">Paste a page to check it</div><ul class="audit" id="c-out"></ul></div></div>
+
+<div class="pane" role="tabpanel" id="p-robots" aria-labelledby="tab-robots" hidden><div>
+<fieldset><legend>AI crawlers to block</legend><div class="row" style="margin-top:10px"><button class="btn line" type="button" data-bots="none">Allow all</button><button class="btn line" type="button" data-bots="train">Block training only</button><button class="btn line" type="button" data-bots="all">Block all</button></div><div class="bots" id="bots"></div></fieldset>
+<div class="f"><label for="r-paths">Folders to keep every crawler out of</label><textarea id="r-paths" rows="3">/admin/
+/cart/</textarea><span class="hint">One per line</span></div>
+<div class="f"><label for="r-map">Sitemap address</label><input id="r-map" value="https://example.com/sitemap.xml"></div>
+</div><div><pre id="o-robots"></pre><div><button class="btn" type="button" data-copy="o-robots">Copy robots.txt</button></div>
+<p class="hint">robots.txt is a request that well-behaved crawlers follow. It does not protect private pages, and a blocked page can still appear in results if others link to it.</p></div></div>
+
+<div class="pane" role="tabpanel" id="p-schema" aria-labelledby="tab-schema" hidden><div>
+<div class="f"><label for="d-type">Type of page</label><select id="d-type"></select></div><div id="d-fields" style="display:grid;gap:16px"></div>
+</div><div><pre id="o-schema"></pre><div class="row"><button class="btn" type="button" data-copy="o-schema">Copy JSON-LD</button><a class="btn line" href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Test it with Google</a></div></div></div>
+</div></section>
+
+<section class="check" id="checklist"><div class="wrap"><h2>Work through a site, step by step</h2>
+<p class="lead">Your ticks are kept in this browser. Each step links to the tools that help with it.</p>
+<div class="progress"><span class="score" id="k-n" role="status"></span><div class="meter"><i id="k-bar"></i></div><button class="btn line" type="button" id="k-reset">Start over</button></div>
+<div class="phases" id="phases"></div></div></section>
+
+<section class="blue add" id="add"><div class="wrap grid"><div><h2>Know a tool that belongs here?</h2>
+<p class="lead">Fill this in to get a line in the right format. Add it to README.md on GitHub and open a pull request. The site rebuilds itself after the merge.</p></div>
+<form id="addForm"><div class="f"><label for="a-name">Tool name</label><input id="a-name" placeholder="Name"></div>
+<div class="f"><label for="a-cat">Category</label><select id="a-cat"><option>All in one SEO tools</option><option>Keyword Research</option><option>Backlink Analysis</option><option>Content Optimization</option><option>Rank Tracking</option><option>Technical SEO</option><option>Local SEO</option><option>SEO Analytics</option><option>SEO Browser Extensions</option><option>Validator / Checker</option><option>Analysis and Site Auditing</option><option>Content and Social Media</option><option>Documentation and Guidelines</option><option>Keyword and Competitor Research</option><option>Performance and Speed</option><option>Rich Snippets and Structured Data</option><option>Articles and eBooks</option><option>Miscellaneous Tools</option></select></div>
+<div class="f wide"><label for="a-url">Link</label><input id="a-url" type="url" placeholder="https://"></div>
+<div class="f wide"><label for="a-desc">What it does, in one sentence</label><input id="a-desc"></div>
+<p class="wide">Paste it at the end of the list under <strong id="a-where"></strong>:</p><pre class="wide" id="o-add"></pre><div class="row wide"><button class="btn" type="button" data-copy="o-add">Copy line</button><a class="btn line" href="https://github.com/touhidshaikh/awesome-seo-tools-techniques/edit/main/README.md" target="_blank" rel="noopener">Edit README on GitHub</a></div></form></div></section>
+</main>
+<footer><div class="wrap row between"><span>Maintained by <a href="https://twitter.com/touhidshaikh22" target="_blank" rel="noopener">@touhidshaikh22</a>. Tool descriptions come from the README.</span><span class="row"><a href="https://github.com/touhidshaikh/awesome-seo-tools-techniques/issues" target="_blank" rel="noopener">Report a problem</a><a href="https://www.writeup-db.com/" target="_blank" rel="noopener">Writeup DB</a></span></div></footer>
+
+<dialog id="stack" aria-labelledby="stackH"><div class="dlg"><div class="row between"><h2 id="stackH">My stack</h2><button class="x" type="button" id="closeStack">Close</button></div>
+<p id="stackEmpty">Nothing saved yet. Press Save beside any tool to keep it here.</p><ul id="stackList"></ul>
+<div class="row" id="stackActs"><button class="btn" type="button" id="shareStack">Copy share link</button><button class="btn line" type="button" id="mdStack">Copy as Markdown</button><button class="x" type="button" id="clearStack">Remove all</button></div></div></dialog>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+<script>
+{
+const SITE = 'http://seo-tools.writeup-db.com/';
+const $ = i => document.getElementById(i), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem('seo-' + k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('seo-' + k, JSON.stringify(v)); } catch {} },
+};
+let toastT;
+const toast = m => { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(toastT); toastT = setTimeout(() => $('toast').hidden = true, 2400); };
+const copy = async (text, done) => {
+  try { await navigator.clipboard.writeText(text); toast(done); }
+  catch { toast('Copy was blocked. Select the text and copy it yourself.'); }
+};
+
+/* ---------- directory: the page's own HTML is the data ---------- */
+const tools = $$('#all .tool').map((el, n) => {
+  const t = { n, el, id: el.id.slice(2), name: el.querySelector('.name').textContent, url: el.querySelector('.go').href,
+    desc: el.querySelector('p').textContent, cats: el.dataset.cats.split(' '), tags: el.dataset.tags.split(' ') };
+  t.ln = t.name.toLowerCase();
+  return t;
+});
+const byId = Object.fromEntries(tools.map(t => [t.id, t]));
+const catBtns = $$('.cat'), catName = Object.fromEntries(catBtns.map(b => [b.dataset.cat, b.querySelector('.cn').textContent]));
+tools.forEach(t => t.text = [t.name, t.desc, new URL(t.url).hostname, ...t.cats.map(c => catName[c]), ...t.tags].join(' ').toLowerCase());
+const cells = $$('.cells i');
+const state = { q: '', cat: '', tags: new Set(), shared: null };
+let shown = tools;
+
+const highlight = (el, words) => {
+  if (!words.length) return;
+  const re = new RegExp('(' + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'ig');
+  el.innerHTML = el.textContent.split(re).map((p, i) => i % 2 ? `<mark>${esc(p)}</mark>` : esc(p)).join('');
+};
+// "links" also finds "link"
+const stem = w => w.length > 3 ? w.replace(/s$/, '') : w;
+function apply() {
+  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean).map(stem);
+  const active = !!(words.length || state.cat || state.tags.size || state.shared);
+  const rank = t => words.reduce((s, w) => s + (t.ln.startsWith(w) ? 6 : t.ln.includes(w) ? 4 : t.desc.toLowerCase().includes(w) ? 1 : 0), 0);
+  shown = tools.filter(t => (!state.shared || state.shared.includes(t.id)) && (!state.cat || t.cats.includes(state.cat))
+    && [...state.tags].every(x => t.tags.includes(x)) && words.every(w => t.text.includes(w)));
+  if (words.length) shown.sort((a, b) => rank(b) - rank(a) || a.n - b.n);
+  const ids = new Set(shown.map(t => t.id));
+  $('wall').classList.toggle('on', active);
+  cells.forEach(c => c.classList.toggle('hit', active && ids.has(c.dataset.t)));
+  catBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === state.cat));
+  $$('.chip[data-tag]').forEach(b => b.setAttribute('aria-pressed', state.tags.has(b.dataset.tag)));
+  $('count').textContent = active ? `${shown.length} of ${tools.length} tools` : `${tools.length} tools`;
+  $('clear').hidden = !active;
+  $('all').hidden = active; $('hits').hidden = !active; $('sharedBar').hidden = !state.shared;
+  if (active) {
+    $('hitsTitle').textContent = state.cat ? catName[state.cat] : state.q ? `Results for “${state.q.trim()}”` : state.shared ? 'A shared stack' : $$('.chip[aria-pressed=true]').map(b => b.textContent).join(' and ') + ' tools';
+    $('hitsIntro').textContent = state.cat ? $(state.cat).querySelector('.intro')?.textContent || '' : '';
+    $('hitList').replaceChildren(...shown.map(t => {
+      const li = t.el.cloneNode(true); li.removeAttribute('id'); li.dataset.id = t.id;
+      highlight(li.querySelector('.name'), words); highlight(li.querySelector('p'), words);
+      return li;
+    }));
+    $('empty').hidden = shown.length > 0;
+  }
+  drawSaves();
+  if (location.host === new URL(SITE).host || location.hostname === 'localhost') {
+    const u = new URL(location.href); state.q.trim() ? u.searchParams.set('q', state.q.trim()) : u.searchParams.delete('q');
+    u.hash = state.cat || (state.shared ? 'stack-' + state.shared.join('-') : active ? '' : u.hash);
+    try { history.replaceState(null, '', u); } catch {}
+  }
+}
+const reset = () => { state.q = $('q').value = ''; state.cat = ''; state.tags.clear(); state.shared = null; if (location.hash) try { history.replaceState(null, '', location.pathname + location.search); } catch {} apply(); };
+const toResults = () => { const y = $('results').getBoundingClientRect().top; if (y < 0 || y > innerHeight * .7) $('results').scrollIntoView(); };
+$('q').addEventListener('input', e => { state.q = e.target.value; apply(); if ($('results').getBoundingClientRect().top < 0) $('results').scrollIntoView({ behavior: 'instant' }); });
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') { toResults(); $('hitList').querySelector('.go')?.focus({ preventScroll: true }); } });
+$('clear').onclick = () => { reset(); $('q').focus(); };
+$('reset').onclick = $('leaveShared').onclick = reset;
+$('wall').addEventListener('click', e => { const b = e.target.closest('.cat'); if (!b) return; state.cat = state.cat === b.dataset.cat ? '' : b.dataset.cat; if (!state.cat && location.hash) try { history.replaceState(null, '', location.pathname + location.search); } catch {} apply(); if (state.cat) toResults(); });
+$$('.chip[data-tag]').forEach(b => b.onclick = () => { const x = b.dataset.tag; state.tags.has(x) ? state.tags.delete(x) : state.tags.add(x); apply(); });
+const flash = el => { el.scrollIntoView({ block: 'center' }); el.classList.add('flash'); el.querySelector('.go').focus({ preventScroll: true }); setTimeout(() => el.classList.remove('flash'), 1800); };
+$('pick').onclick = () => {
+  if (!shown.length) return toast('Nothing to pick from. Clear a filter first.');
+  const t = shown[Math.random() * shown.length | 0];
+  flash($('all').hidden ? $('hitList').querySelector(`[data-id="${t.id}"]`) : t.el);
+};
+$('wall').addEventListener('pointermove', e => {
+  const t = e.pointerType === 'mouse' && byId[e.target.dataset.t]; $('tip').hidden = !t;
+  if (t) { $('tip').textContent = t.name; $('tip').style.left = Math.min(e.clientX + 12, innerWidth - $('tip').offsetWidth - 8) + 'px'; $('tip').style.top = e.clientY + 16 + 'px'; }
+});
+$('wall').addEventListener('pointerleave', () => $('tip').hidden = true);
+document.addEventListener('keydown', e => {
+  if ($('stack').open) return;
+  if (e.key === '/' && !e.target.closest('input,textarea,select')) { e.preventDefault(); $('q').focus(); $('q').select(); }
+  if (e.key === 'Escape' && e.target === $('q')) reset();
+});
+// Long descriptions fold to three lines
+tools.forEach(t => { if (t.desc.length > 190) { t.el.querySelector('p').classList.add('long'); t.el.querySelector('p').insertAdjacentHTML('afterend', '<button class="more" type="button" aria-expanded="false">Read more</button>'); } });
+
+/* ---------- my stack ---------- */
+let saved = store.get('stack', []).filter(i => byId[i]);
+function drawSaves() {
+  $$('.tool').forEach(li => { const on = saved.includes(li.dataset.id || li.id.slice(2)), b = li.querySelector('.save'); b.setAttribute('aria-pressed', on); b.textContent = on ? 'Saved' : 'Save'; });
+  $('stackN').textContent = saved.length;
+  $('stackEmpty').hidden = saved.length > 0; $('stackActs').hidden = !saved.length;
+  $('stackList').innerHTML = saved.map(i => `<li><a href="${esc(byId[i].url)}" target="_blank" rel="noopener">${esc(byId[i].name)}</a><button type="button" data-rm="${i}" aria-label="Remove ${esc(byId[i].name)}">Remove</button></li>`).join('');
+}
+const setSaved = v => { saved = v; store.set('stack', saved); drawSaves(); };
+$('results').addEventListener('click', e => {
+  const li = e.target.closest('.tool'), id = li && (li.dataset.id || li.id.slice(2));
+  if (e.target.closest('.save')) setSaved(saved.includes(id) ? saved.filter(x => x !== id) : [...saved, id]);
+  const m = e.target.closest('.more');
+  if (m) { const o = li.querySelector('p').classList.toggle('open'); m.textContent = o ? 'Read less' : 'Read more'; m.setAttribute('aria-expanded', o); }
+});
+$('openStack').onclick = () => $('stack').showModal();
+$('closeStack').onclick = () => $('stack').close();
+$('stack').addEventListener('click', e => {
+  if (e.target === $('stack')) $('stack').close();
+  const i = e.target.dataset.rm; if (i) { setSaved(saved.filter(x => x !== i)); ($('stackList').querySelector('button') || $('closeStack')).focus(); }
+});
+// Toasts sit under an open dialog, so its buttons answer in place
+const said = (b, text) => { const old = b.dataset.t ||= b.textContent; return navigator.clipboard.writeText(text).then(() => 'Copied', () => 'Copy was blocked').then(m => { b.textContent = m; setTimeout(() => b.textContent = old, 1600); }); };
+$('shareStack').onclick = e => said(e.target, SITE + '#stack-' + saved.join('-'));
+$('mdStack').onclick = e => said(e.target, saved.map(i => `- [${byId[i].name}](${byId[i].url}) - ${byId[i].desc}`).join('\n'));
+$('clearStack').onclick = () => { setSaved([]); $('closeStack').focus(); };
+$('saveShared').onclick = () => { setSaved([...new Set([...saved, ...state.shared])]); toast('Added to your stack'); };
+
+/* ---------- links into the page ---------- */
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const id = (h.match(/[?&]id=([\w-]+)/) || [, h])[1]; // links from the old site looked like #/?id=keyword-research
+  if (catName[id]) { state.cat = id; state.shared = null; state.q = $('q').value = ''; state.tags.clear(); apply(); $('results').scrollIntoView(); }
+  else if (id.startsWith('stack-')) { const ids = id.slice(6).split('-').filter(i => byId[i]); if (ids.length) { state.shared = ids; $('sharedText').textContent = `Someone shared ${ids.length} ${ids.length === 1 ? 'tool' : 'tools'} with you`; apply(); } }
+  else if (id.startsWith('t-') && byId[id.slice(2)]) { reset(); flash($(id)); }
+}
+addEventListener('hashchange', route);
+// A link to the category that is already in the address fires no hashchange
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a && a.getAttribute('href') === location.hash) route(); });
+
+/* ---------- workbench ---------- */
+const tabs = $$('[role=tab]');
+const openTab = b => { tabs.forEach(t => { const on = t === b; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; $(t.getAttribute('aria-controls')).hidden = !on; }); store.set('tab', b.id); };
+tabs.forEach((b, i) => { b.onclick = () => openTab(b); b.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; openTab(n); n.focus(); } }; });
+
+let dev = 'd';
+const ctx = document.createElement('canvas').getContext('2d');
+const width = (s, px) => { ctx.font = px + 'px Arial'; return ctx.measureText(s).width; };
+const cut = (s, px, max) => { if (width(s, px) <= max) return s; let n = s.length; while (n && width(s.slice(0, n) + ' ...', px) > max) n--; return s.slice(0, n).replace(/\s+\S*$/, '') + ' ...'; };
+const LIM = { d: { title: 580, desc: 920 }, m: { title: 640, desc: 680 } };
+function snippet() {
+  const v = { title: $('s-title').value.trim(), desc: $('s-desc').value.trim() }, url = $('s-url').value.trim();
+  for (const k of ['title', 'desc']) {
+    const px = k === 'title' ? 20 : 14, max = LIM[dev][k], w = Math.round(width(v[k], px)), over = w > max;
+    $('m-' + k).firstChild.style.width = Math.min(100, w / max * 100) + '%'; $('m-' + k).classList.toggle('bad', over);
+    $('h-' + k).textContent = !v[k] ? 'Empty. Google will write its own.' : `${v[k].length} characters, ${w} of about ${max} pixels.` + (over ? ' The end will likely be cut off.' : ''); $('h-' + k).classList.toggle('over', over);
+    $('v-' + k).textContent = cut(v[k], px, max) || (k === 'title' ? 'Your page title' : 'Your description');
+  }
+  let u; try { u = new URL(url); } catch {}
+  $('v-url').textContent = u ? [u.host, ...u.pathname.split('/').filter(Boolean)].join(' › ') : 'Enter a full address that starts with https://';
+  $('serp').classList.toggle('m', dev === 'm');
+  $('o-snippet').textContent = `<title>${esc(v.title)}</title>\n<meta name="description" content="${esc(v.desc)}">\n<link rel="canonical" href="${esc(url)}">\n<meta property="og:title" content="${esc(v.title)}">\n<meta property="og:description" content="${esc(v.desc)}">\n<meta property="og:url" content="${esc(url)}">`;
+}
+$$('[data-dev]').forEach(b => b.onclick = () => { dev = b.dataset.dev; $$('[data-dev]').forEach(x => x.setAttribute('aria-pressed', x === b)); snippet(); });
+
+const SAMPLE = `<!DOCTYPE html>
 <html>
   <head>
-    <title>SEO Awesome Tools and Techniques</title>
-    <meta name="description" value="This repository is a curated list of SEO tools, techniques, and resources designed to help marketers, developers, and SEO enthusiasts optimize their websites for search engines. From keyword research and backlink analysis to performance optimization and rank tracking, find everything you need to elevate your SEO game.">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta charset="UTF-8" />
-    <link
-      rel="stylesheet"
-      href="//cdn.jsdelivr.net/npm/docsify@4/themes/vue.css"
-    />
+    <title>Handmade oak desks</title>
+    <meta name="description" value="Solid oak desks, built to order.">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
   </head>
   <body>
+    <img src="desk.jpg">
     <div id="app">Loading ....</div>
-    <script>
-      window.$docsify = {
-        name: "SEO Awesome Tools and Techniques",
-        repo: "touhidshaikh/awesome-seo-tools-techniques",
-        search: ["/"],
-      };
-    </script>
-    <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+    <script src="app.js"><\/script>
   </body>
+</html>`;
+function audit() {
+  const src = $('c-html').value;
+  if (!src.trim()) { $('c-score').textContent = 'Paste a page to check it'; $('c-out').innerHTML = ''; return; }
+  const d = new DOMParser().parseFromString(src, 'text/html'), one = s => d.querySelector(s), all = s => [...d.querySelectorAll(s)], out = [];
+  const add = (ok, good, bad) => out.push([ok, ok ? good : bad]);
+  const title = one('head title')?.textContent.trim() || '', w = Math.round(width(title, 20));
+  add(title && w <= 580, `The title fits: “${title}”`, title ? `The title is about ${w} pixels wide. Google shows around 580.` : 'There is no title.');
+  const m = one('meta[name="description" i]'), desc = m?.getAttribute('content')?.trim();
+  add(desc, `There is a meta description of ${desc?.length} characters.`, m?.hasAttribute('value') ? 'The meta description uses value= where it needs content=, so search engines see nothing.' : 'There is no meta description.');
+  const h1 = all('h1').length; add(h1 === 1, 'There is one h1 heading.', h1 ? `There are ${h1} h1 headings. One clear main heading is easier to follow.` : 'There is no h1 heading in the source.');
+  const robots = all('meta[name="robots" i],meta[name="googlebot" i]').map(x => x.content).join(' '); add(!/noindex|\bnone\b/i.test(robots), 'Nothing in the HTML asks search engines to skip the page.', 'A robots meta tag says noindex, so the page will stay out of search.');
+  const bodyCopy = d.body.cloneNode(true); bodyCopy.querySelectorAll('script,style,noscript,template').forEach(x => x.remove());
+  const words = (bodyCopy.textContent.match(/\S+/g) || []).length; add(words >= 100, `${words.toLocaleString()} words are readable without JavaScript.`, `Only ${words} words are readable without JavaScript. Crawlers that don't run scripts see almost nothing.`);
+  add(one('link[rel~="canonical" i][href]'), 'There is a canonical link.', 'There is no canonical link.');
+  add(one('meta[name="viewport" i]'), 'The page is set up for phones.', 'There is no viewport tag, so phones show the desktop layout.');
+  add(d.documentElement.lang, `The page language is set to ${d.documentElement.lang}.`, 'The html tag has no lang attribute.');
+  const imgs = all('img'), noAlt = imgs.filter(i => !i.hasAttribute('alt')).length; add(!noAlt, imgs.length ? `All ${imgs.length} images have an alt attribute.` : 'There are no images to describe.', `${noAlt} of ${imgs.length} images have no alt attribute.`);
+  const og = ['title', 'image'].filter(k => !one(`meta[property="og:${k}"]`)); add(!og.length, 'Shared links will show a title and an image.', `Missing for shared links: ${og.map(k => 'og:' + k).join(' and ')}.`);
+  const ld = all('script[type="application/ld+json"]'), broken = ld.filter(s => { try { JSON.parse(s.textContent); } catch { return true; } }).length;
+  add(ld.length && !broken, 'Structured data is present and is valid JSON.', broken ? 'A structured data block is not valid JSON, so it will be ignored.' : 'There is no JSON-LD structured data.');
+  const good = out.filter(x => x[0]).length;
+  $('c-score').textContent = `${good} of ${out.length} checks passed`;
+  $('c-out').innerHTML = out.sort((a, b) => !!a[0] - !!b[0]).map(([ok, t]) => `<li class="${ok ? '' : 'bad'}"><b>${ok ? 'Good' : 'Fix'}</b><span>${esc(t)}</span></li>`).join('');
+}
+$('c-sample').onclick = () => { $('c-html').value = SAMPLE; keep($('c-html')); audit(); };
+
+// t: collects text for model training. The others fetch pages to answer or search.
+const BOTS = [['GPTBot', 'OpenAI, training', 1], ['OAI-SearchBot', 'ChatGPT search'], ['ChatGPT-User', 'ChatGPT, when a user asks'], ['ClaudeBot', 'Anthropic, training', 1], ['Claude-SearchBot', 'Claude search'], ['Claude-User', 'Claude, when a user asks'], ['Google-Extended', 'Google Gemini, training', 1], ['PerplexityBot', 'Perplexity search'], ['CCBot', 'Common Crawl, open dataset', 1], ['Applebot-Extended', 'Apple, training', 1], ['meta-externalagent', 'Meta, training', 1], ['Bytespider', 'ByteDance, training', 1]];
+$('bots').innerHTML = BOTS.map(([b, d]) => `<label><input type="checkbox" id="b-${b}"><span>${b}<small>${d}</small></span></label>`).join('');
+function robots() {
+  const blocked = BOTS.filter(([b]) => $('b-' + b).checked), paths = $('r-paths').value.split('\n').map(s => s.trim()).filter(Boolean).map(p => p[0] === '/' ? p : '/' + p), map = $('r-map').value.trim();
+  $('o-robots').textContent = [blocked.length && blocked.map(([b]) => 'User-agent: ' + b).join('\n') + '\nDisallow: /', 'User-agent: *\n' + (paths.length ? paths.map(p => 'Disallow: ' + p).join('\n') : 'Disallow:'), map && 'Sitemap: ' + map].filter(Boolean).join('\n\n');
+}
+$$('[data-bots]').forEach(b => b.onclick = () => { BOTS.forEach(([n, , t]) => { const c = $('b-' + n); c.checked = b.dataset.bots === 'all' || (b.dataset.bots === 'train' && !!t); keep(c); }); robots(); });
+
+const TYPES = {
+  Article: { f: [['headline', 'Headline', 'How to find broken links'], ['author', 'Author', 'Asha Rao'], ['date', 'Published on', '2026-01-15', 'date'], ['image', 'Image address', 'https://example.com/cover.jpg']], make: v => ({ '@type': 'Article', headline: v.headline, author: { '@type': 'Person', name: v.author }, datePublished: v.date, image: v.image }) },
+  'Breadcrumb trail': { f: [['trail', 'One level per line: name, then address', 'Home https://example.com/\nGuides https://example.com/guides/\nBroken links https://example.com/guides/broken-links', 'area']], make: v => ({ '@type': 'BreadcrumbList', itemListElement: v.trail.split('\n').filter(s => s.trim()).map((s, i) => { const m = s.trim().match(/^(.*?)\s*(https?:\S+)?$/); return { '@type': 'ListItem', position: i + 1, name: m[1], item: m[2] }; }) }) },
+  'Local business': { f: [['name', 'Business name', 'Corner Bakery'], ['street', 'Street', '12 Market Street'], ['city', 'City', 'Pune'], ['country', 'Country code', 'IN'], ['phone', 'Phone', '+91 00000 00000'], ['url', 'Website', 'https://example.com']], make: v => ({ '@type': 'LocalBusiness', name: v.name, address: { '@type': 'PostalAddress', streetAddress: v.street, addressLocality: v.city, addressCountry: v.country }, telephone: v.phone, url: v.url }) },
+  Organization: { f: [['name', 'Name', 'Example Ltd'], ['url', 'Website', 'https://example.com'], ['logo', 'Logo address', 'https://example.com/logo.png'], ['same', 'Profile links, one per line', 'https://github.com/example', 'area']], make: v => ({ '@type': 'Organization', name: v.name, url: v.url, logo: v.logo, sameAs: v.same.split('\n').map(s => s.trim()).filter(Boolean) }) },
+};
+$('d-type').innerHTML = Object.keys(TYPES).map(t => `<option>${t}</option>`).join('');
+const fid = k => 'd-' + $('d-type').value.replace(/\W/g, '') + '-' + k;
+function fields() {
+  $('d-fields').innerHTML = TYPES[$('d-type').value].f.map(([k, l, v, t]) => { const val = esc(form[fid(k)] ?? v); return `<div class="f"><label for="${fid(k)}">${l}</label>${t === 'area' ? `<textarea id="${fid(k)}" rows="4">${val}</textarea>` : `<input id="${fid(k)}" type="${t || 'text'}" value="${val}">`}</div>`; }).join('');
+  schema();
+}
+function schema() {
+  const T = TYPES[$('d-type').value], v = Object.fromEntries(T.f.map(([k]) => [k, $(fid(k)).value.trim()]));
+  const tidy = o => Array.isArray(o) ? o.map(tidy) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, x]) => [k, tidy(x)]).filter(([, x]) => x !== '' && x !== undefined && !(Array.isArray(x) && !x.length))) : o;
+  $('o-schema').textContent = '<script type="application/ld+json">\n' + JSON.stringify({ '@context': 'https://schema.org', ...tidy(T.make(v)) }, null, 2).replace(/</g, '\\u003c') + '\n<\/script>';
+}
+
+function addLine() {
+  const v = k => $('a-' + k).value.trim().replace(/[\r\n]+/g, ' ');
+  $('a-where').textContent = $('a-cat').value;
+  $('o-add').textContent = `- [${v('name') || 'Tool name'}](${v('url') || 'https://example.com'}) - ${v('desc') || 'What it does.'}`;
+}
+$('addForm').addEventListener('submit', e => e.preventDefault());
+$$('[data-copy]').forEach(b => b.onclick = () => copy($(b.dataset.copy).textContent, 'Copied'));
+
+/* ---------- checklist ---------- */
+const STEPS = [
+  ['Get found', [['gsc', 'Verify the site in Google Search Console', 'seo-analytics'], ['map', 'Submit an XML sitemap that lists only live pages', 'validator--checker'], ['rob', 'Check that robots.txt blocks nothing important', 'validator--checker'], ['idx', 'Look for accidental noindex tags', 'technical-seo'], ['https', 'Serve every page over HTTPS at one address', 'technical-seo']]],
+  ['Make pages work', [['speed', 'Test speed on a phone and fix the slowest template first', 'performance-and-speed'], ['links', 'Fix broken links and redirect chains', 'technical-seo'], ['nojs', 'Make sure the main content is in the HTML', 'analysis-and-site-auditing'], ['dup', 'Set canonicals on duplicate pages', 'technical-seo']]],
+  ['Match what people search', [['kw', 'Pick one main search per page', 'keyword-research'], ['comp', 'See what already ranks for it, and why', 'keyword-and-competitor-research'], ['title', 'Write a unique title and description for each page', 'content-optimization'], ['help', 'Answer the question near the top of the page', 'content-optimization']]],
+  ['Stand out', [['schema', 'Add structured data that matches the page', 'rich-snippets-and-structured-data'], ['og', 'Set a title and image for shared links', 'rich-snippets-and-structured-data'], ['local', 'Complete your business profile if you serve an area', 'local-seo']]],
+  ['Keep going', [['bl', 'Find sites that link to rivals but not to you', 'backlink-analysis'], ['rank', 'Track a short list of searches every week', 'rank-tracking'], ['old', 'Refresh or merge pages that lost traffic', 'seo-analytics']]],
+];
+const allSteps = STEPS.flatMap(s => s[1]);
+let done = store.get('done', []);
+$('phases').innerHTML = STEPS.map(([h, l]) => `<div><h3>${h}</h3><ul>${l.map(([k, t, c]) => `<li><label><input type="checkbox" data-step="${k}"${done.includes(k) ? ' checked' : ''}><span>${t}</span></label>${catName[c] ? `<a href="#${c}">${esc(catName[c])} tools</a>` : ''}</li>`).join('')}</ul></div>`).join('');
+const drawSteps = () => { const n = allSteps.filter(s => done.includes(s[0])).length; $('k-n').textContent = `${n} of ${allSteps.length} done`; $('k-bar').style.width = n / allSteps.length * 100 + '%'; };
+$('phases').addEventListener('change', e => { const k = e.target.dataset.step; done = e.target.checked ? [...done, k] : done.filter(x => x !== k); store.set('done', done); drawSteps(); });
+$('k-reset').onclick = () => { done = []; store.set('done', done); $$('[data-step]').forEach(c => c.checked = false); drawSteps(); };
+
+/* ---------- remember what is typed, then start ---------- */
+const form = store.get('form', {});
+function keep(e) { form[e.id] = e.type === 'checkbox' ? e.checked : e.value; store.set('form', form); }
+const redraw = { s: snippet, c: audit, b: robots, r: robots, d: schema, a: addLine };
+for (const area of [$('workbench'), $('add')]) area.addEventListener('input', e => { if (!e.target.id) return; keep(e.target); e.target === $('d-type') ? fields() : redraw[e.target.id[0]]?.(); });
+$$('#workbench [id],#add [id]').filter(e => e.matches('input,textarea,select') && e.id in form).forEach(e => e.type === 'checkbox' ? e.checked = form[e.id] : e.value = form[e.id]);
+fields(); snippet(); audit(); robots(); addLine(); drawSteps();
+const last = $(store.get('tab', '')); if (last) openTab(last);
+state.q = $('q').value = new URLSearchParams(location.search).get('q') || '';
+if (state.q) apply(); else drawSaves();
+if (location.hash) route();
+}
+</script>
+</body>
 </html>

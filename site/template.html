@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEO Awesome Tools and Techniques: {{N}} SEO tools</title>
+<meta name="claude:search" content="Searchable directory of {{N}} SEO tools in {{CATS}} categories. People search and filter tools, save a stack, preview a search snippet, check page HTML, build robots.txt and structured data, and track an SEO checklist. Link-blue field with a wall of small cells that light up yellow as you type. An awesome list turned into an interactive site.">
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{SITE}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{N}} SEO tools, one search box">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:image" content="{{SITE}}og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a0dab">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231a0dab' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M6 7h9v5H6zM17 7h9v5h-9zM6 20h9v5H6zM17 20h9v5h-9zM17 13.5h9v5h-9z'/%3E%3Cpath fill='%23ffe83d' d='M6 13.5h9v5H6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+<style>
+{{CSS}}</style>
+<script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body>
+<header class="blue"><div class="wrap">
+<a class="brand" href="{{SITE}}">SEO Awesome Tools and Techniques</a>
+<a href="#workbench">Workbench</a><a href="#checklist">Checklist</a><a class="gh" href="{{REPO}}" target="_blank" rel="noopener">GitHub</a>
+<button type="button" id="openStack">My stack <span id="stackN">0</span></button>
+</div></header>
+
+<main>
+<div id="directory">
+<div class="blue hero"><div class="wrap"><h1>{{N}} SEO tools, one search box</h1>
+<p>Each cell below is a tool. Type what you need and watch the matches light up.</p></div></div>
+<div class="blue bar"><div class="wrap">
+<div class="search" role="search"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#1a0dab" stroke-width="2.5" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="m14 14 6 6"/></svg>
+<input id="q" type="search" autocomplete="off" placeholder="Try broken links or schema" aria-label="Search the tools"><kbd title="Press / to search">/</kbd><button type="button" id="clear" hidden>Clear</button></div>
+<div class="tools-row">
+<button class="chip" type="button" data-tag="free" aria-pressed="false" title="The description says it is free or has a free tool">Free</button>
+<button class="chip" type="button" data-tag="open-source" aria-pressed="false">Open source</button>
+<button class="chip" type="button" data-tag="ai" aria-pressed="false">AI</button>
+<button class="chip" type="button" data-tag="extension" aria-pressed="false">Browser extension</button>
+<button class="chip" type="button" id="pick">Pick one for me</button>
+<span id="count" role="status">{{N}} tools</span></div>
+</div></div>
+<div class="blue"><div class="wrap wall" id="wall" role="group" aria-label="Filter by category">
+{{WALL}}
+</div></div>
+<div class="wrap" id="results">
+<div id="sharedBar" class="row" hidden><strong id="sharedText"></strong><span class="row"><button class="btn" type="button" id="saveShared">Save all to my stack</button><button class="btn line" type="button" id="leaveShared">Show every tool</button></span></div>
+<div id="hits" hidden><h2 id="hitsTitle"></h2><p class="intro" id="hitsIntro"></p><ul class="tools" id="hitList"></ul>
+<div class="empty" id="empty" hidden><p>No tool here matches all of that. Use fewer words, or remove a filter. If you know a tool that belongs here, add it.</p><div class="row"><button class="btn" type="button" id="reset">Clear search and filters</button><a class="btn line" href="#add">Add a tool</a></div></div></div>
+<div id="all">
+{{LIST}}
+</div></div></div>
+
+<section class="bench" id="workbench"><div class="wrap">
+<h2>Do the quick jobs right here</h2>
+<p class="lead">Four small tools that run in your browser. Nothing you type is sent anywhere.</p>
+<div class="tabs" role="tablist" aria-label="Workbench tools">
+<button role="tab" type="button" id="tab-snippet" aria-controls="p-snippet" aria-selected="true">Search snippet</button>
+<button role="tab" type="button" id="tab-page" aria-controls="p-page" aria-selected="false" tabindex="-1">Page check</button>
+<button role="tab" type="button" id="tab-robots" aria-controls="p-robots" aria-selected="false" tabindex="-1">robots.txt</button>
+<button role="tab" type="button" id="tab-schema" aria-controls="p-schema" aria-selected="false" tabindex="-1">Structured data</button></div>
+
+<div class="pane" role="tabpanel" id="p-snippet" aria-labelledby="tab-snippet"><div>
+<div class="f"><label for="s-title">Page title</label><input id="s-title" value="How to Find Broken Links on Your Website (Free Methods)"><div class="meter" id="m-title"><i></i></div><span class="hint" id="h-title"></span></div>
+<div class="f"><label for="s-url">Page address</label><input id="s-url" value="https://example.com/guides/broken-links"></div>
+<div class="f"><label for="s-desc">Meta description</label><textarea id="s-desc" rows="4">Broken links cost you visitors and crawl budget. Find every one with these free checkers, then fix them in the right order.</textarea><div class="meter" id="m-desc"><i></i></div><span class="hint" id="h-desc"></span></div>
+</div><div>
+<div class="seg" role="group" aria-label="Preview size"><button type="button" data-dev="d" aria-pressed="true">Desktop</button><button type="button" data-dev="m" aria-pressed="false">Mobile</button></div>
+<div class="serp" id="serp"><div id="v-url"></div><b id="v-title"></b><p id="v-desc"></p></div>
+<p class="hint">Cut-off points are estimates. Google changes them and often rewrites titles and descriptions.</p>
+<pre id="o-snippet"></pre><div><button class="btn" type="button" data-copy="o-snippet">Copy tags</button></div>
+</div></div>
+
+<div class="pane" role="tabpanel" id="p-page" aria-labelledby="tab-page" hidden><div>
+<div class="f"><label for="c-html">Paste the page's HTML source</label><textarea id="c-html" rows="16" spellcheck="false" placeholder="In your browser, open the page, press Ctrl+U, copy everything and paste it here"></textarea></div>
+<div><button class="btn line" type="button" id="c-sample">Load an example with problems</button></div>
+</div><div><div class="score" id="c-score" role="status">Paste a page to check it</div><ul class="audit" id="c-out"></ul></div></div>
+
+<div class="pane" role="tabpanel" id="p-robots" aria-labelledby="tab-robots" hidden><div>
+<fieldset><legend>AI crawlers to block</legend><div class="row" style="margin-top:10px"><button class="btn line" type="button" data-bots="none">Allow all</button><button class="btn line" type="button" data-bots="train">Block training only</button><button class="btn line" type="button" data-bots="all">Block all</button></div><div class="bots" id="bots"></div></fieldset>
+<div class="f"><label for="r-paths">Folders to keep every crawler out of</label><textarea id="r-paths" rows="3">/admin/
+/cart/</textarea><span class="hint">One per line</span></div>
+<div class="f"><label for="r-map">Sitemap address</label><input id="r-map" value="https://example.com/sitemap.xml"></div>
+</div><div><pre id="o-robots"></pre><div><button class="btn" type="button" data-copy="o-robots">Copy robots.txt</button></div>
+<p class="hint">robots.txt is a request that well-behaved crawlers follow. It does not protect private pages, and a blocked page can still appear in results if others link to it.</p></div></div>
+
+<div class="pane" role="tabpanel" id="p-schema" aria-labelledby="tab-schema" hidden><div>
+<div class="f"><label for="d-type">Type of page</label><select id="d-type"></select></div><div id="d-fields" style="display:grid;gap:16px"></div>
+</div><div><pre id="o-schema"></pre><div class="row"><button class="btn" type="button" data-copy="o-schema">Copy JSON-LD</button><a class="btn line" href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Test it with Google</a></div></div></div>
+</div></section>
+
+<section class="check" id="checklist"><div class="wrap"><h2>Work through a site, step by step</h2>
+<p class="lead">Your ticks are kept in this browser. Each step links to the tools that help with it.</p>
+<div class="progress"><span class="score" id="k-n" role="status"></span><div class="meter"><i id="k-bar"></i></div><button class="btn line" type="button" id="k-reset">Start over</button></div>
+<div class="phases" id="phases"></div></div></section>
+
+<section class="blue add" id="add"><div class="wrap grid"><div><h2>Know a tool that belongs here?</h2>
+<p class="lead">Fill this in to get a line in the right format. Add it to README.md on GitHub and open a pull request. The site rebuilds itself after the merge.</p></div>
+<form id="addForm"><div class="f"><label for="a-name">Tool name</label><input id="a-name" placeholder="Name"></div>
+<div class="f"><label for="a-cat">Category</label><select id="a-cat">{{OPTIONS}}</select></div>
+<div class="f wide"><label for="a-url">Link</label><input id="a-url" type="url" placeholder="https://"></div>
+<div class="f wide"><label for="a-desc">What it does, in one sentence</label><input id="a-desc"></div>
+<p class="wide">Paste it at the end of the list under <strong id="a-where"></strong>:</p><pre class="wide" id="o-add"></pre><div class="row wide"><button class="btn" type="button" data-copy="o-add">Copy line</button><a class="btn line" href="{{REPO}}/edit/main/README.md" target="_blank" rel="noopener">Edit README on GitHub</a></div></form></div></section>
+</main>
+<footer><div class="wrap row between"><span>Maintained by <a href="https://twitter.com/touhidshaikh22" target="_blank" rel="noopener">@touhidshaikh22</a>. Tool descriptions come from the README.</span><span class="row"><a href="{{REPO}}/issues" target="_blank" rel="noopener">Report a problem</a><a href="https://www.writeup-db.com/" target="_blank" rel="noopener">Writeup DB</a></span></div></footer>
+
+<dialog id="stack" aria-labelledby="stackH"><div class="dlg"><div class="row between"><h2 id="stackH">My stack</h2><button class="x" type="button" id="closeStack">Close</button></div>
+<p id="stackEmpty">Nothing saved yet. Press Save beside any tool to keep it here.</p><ul id="stackList"></ul>
+<div class="row" id="stackActs"><button class="btn" type="button" id="shareStack">Copy share link</button><button class="btn line" type="button" id="mdStack">Copy as Markdown</button><button class="x" type="button" id="clearStack">Remove all</button></div></div></dialog>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+<script>
+{{JS}}</script>
+</body>
+</html>
